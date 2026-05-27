@@ -7,7 +7,7 @@
       "path": "github.com/getboltix/boltix-go"
     }
   },
-  "originGitCommit": "5fc05cc677d27fcc11389be17db3a8c7f3ed008e",
+  "originGitCommit": "db5fe617dc7d9ab132461eab61e6980d0a8a3b76",
   "originGitCommitIsDirty": true,
   "invokedBy": "ci",
   "ciProvider": "github"
