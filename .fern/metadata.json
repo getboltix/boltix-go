@@ -1,0 +1,14 @@
+{
+  "cliVersion": "5.38.0",
+  "generatorName": "fernapi/fern-go-sdk",
+  "generatorVersion": "1.40.0",
+  "generatorConfig": {
+    "module": {
+      "path": "github.com/getboltix/boltix-go"
+    }
+  },
+  "originGitCommit": "5fc05cc677d27fcc11389be17db3a8c7f3ed008e",
+  "originGitCommitIsDirty": true,
+  "invokedBy": "ci",
+  "ciProvider": "github"
+}

@@ -1,0 +1,3705 @@
+{
+  "mappings": [
+    {
+      "id": "bda53a26-1b3d-41a4-ba9a-a985ba24059d",
+      "name": "List accounts - default",
+      "request": {
+        "urlPathTemplate": "/v1/accounts",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListAccountsOutputBody.json\",\n  \"accounts\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/IdentityAccountResponse.json\",\n      \"active\": true,\n      \"available\": true,\n      \"config\": {\n        \"key\": \"value\"\n      },\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"display_name\": \"display_name\",\n      \"email\": \"email\",\n      \"id\": \"id\",\n      \"idp_type\": \"idp_type\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"organization_id\": \"organization_id\",\n      \"role_id\": \"role_id\",\n      \"super_admin\": true\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "bda53a26-1b3d-41a4-ba9a-a985ba24059d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "707118f9-604d-425b-ad3a-45c7d1293020",
+      "name": "Create account - default",
+      "request": {
+        "urlPathTemplate": "/v1/accounts",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/IdentityAccountResponse.json\",\n  \"active\": true,\n  \"available\": true,\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_name\": \"display_name\",\n  \"email\": \"email\",\n  \"id\": \"id\",\n  \"idp_type\": \"idp_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"role_id\": \"role_id\",\n  \"super_admin\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "707118f9-604d-425b-ad3a-45c7d1293020",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "b4a7858c-e049-4773-b8e0-6d5c7b24178c",
+      "name": "Get profile - default",
+      "request": {
+        "urlPathTemplate": "/v1/profile",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/IdentityAccountResponse.json\",\n  \"active\": true,\n  \"available\": true,\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_name\": \"display_name\",\n  \"email\": \"email\",\n  \"id\": \"id\",\n  \"idp_type\": \"idp_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"role_id\": \"role_id\",\n  \"super_admin\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b4a7858c-e049-4773-b8e0-6d5c7b24178c",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "1fff3219-b84b-4c1c-a24e-9f0d614ecdc6",
+      "name": "Update profile - default",
+      "request": {
+        "urlPathTemplate": "/v1/profile",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/IdentityAccountResponse.json\",\n  \"active\": true,\n  \"available\": true,\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_name\": \"display_name\",\n  \"email\": \"email\",\n  \"id\": \"id\",\n  \"idp_type\": \"idp_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"role_id\": \"role_id\",\n  \"super_admin\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "1fff3219-b84b-4c1c-a24e-9f0d614ecdc6",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "1c92064c-0fcc-4a11-a035-61362189de28",
+      "name": "List actions - default",
+      "request": {
+        "urlPathTemplate": "/v1/actions",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListActionsOutputBody.json\",\n  \"actions\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/ActionResponse.json\",\n      \"action_type\": \"action_type\",\n      \"config\": {\n        \"key\": \"value\"\n      },\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"display_order\": 1000000,\n      \"icon\": \"icon\",\n      \"id\": \"id\",\n      \"is_active\": true,\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "1c92064c-0fcc-4a11-a035-61362189de28",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "90356515-6875-4e05-9065-4fe5e4570ee9",
+      "name": "Create action - default",
+      "request": {
+        "urlPathTemplate": "/v1/actions",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ActionResponse.json\",\n  \"action_type\": \"action_type\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_order\": 1000000,\n  \"icon\": \"icon\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "90356515-6875-4e05-9065-4fe5e4570ee9",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "a21d19ad-6f17-4fa1-bca5-3464ab48bc83",
+      "name": "Get action - default",
+      "request": {
+        "urlPathTemplate": "/v1/actions/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ActionResponse.json\",\n  \"action_type\": \"action_type\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_order\": 1000000,\n  \"icon\": \"icon\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "a21d19ad-6f17-4fa1-bca5-3464ab48bc83",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "b1ed9274-87a2-4fa4-9b13-9f438c88a31a",
+      "name": "Update action - default",
+      "request": {
+        "urlPathTemplate": "/v1/actions/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ActionResponse.json\",\n  \"action_type\": \"action_type\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_order\": 1000000,\n  \"icon\": \"icon\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b1ed9274-87a2-4fa4-9b13-9f438c88a31a",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d3a26793-de45-4be6-9e9e-e4b608edcb58",
+      "name": "Delete action - default",
+      "request": {
+        "urlPathTemplate": "/v1/actions/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d3a26793-de45-4be6-9e9e-e4b608edcb58",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "0796e39a-ea6f-4fef-8990-6982f5414c79",
+      "name": "List webhooks - default",
+      "request": {
+        "urlPathTemplate": "/v1/webhooks",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListWebhooksOutputBody.json\",\n  \"webhooks\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/WebhookResponse.json\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"events\": {\n        \"key\": \"value\"\n      },\n      \"has_secret\": true,\n      \"headers\": {\n        \"key\": \"value\"\n      },\n      \"id\": \"id\",\n      \"is_active\": true,\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"url\": \"url\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "0796e39a-ea6f-4fef-8990-6982f5414c79",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "3d665efb-75b5-467d-a438-54fe790f495c",
+      "name": "Create webhook - default",
+      "request": {
+        "urlPathTemplate": "/v1/webhooks",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/WebhookResponse.json\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"events\": {\n    \"key\": \"value\"\n  },\n  \"has_secret\": true,\n  \"headers\": {\n    \"key\": \"value\"\n  },\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"url\": \"url\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3d665efb-75b5-467d-a438-54fe790f495c",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "7999e808-6e25-4c90-a128-55b9b47cce59",
+      "name": "Get webhook - default",
+      "request": {
+        "urlPathTemplate": "/v1/webhooks/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/WebhookResponse.json\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"events\": {\n    \"key\": \"value\"\n  },\n  \"has_secret\": true,\n  \"headers\": {\n    \"key\": \"value\"\n  },\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"url\": \"url\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "7999e808-6e25-4c90-a128-55b9b47cce59",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "5845eabf-1c99-42fe-9bfd-73cfc6210b5f",
+      "name": "Update webhook - default",
+      "request": {
+        "urlPathTemplate": "/v1/webhooks/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/WebhookResponse.json\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"events\": {\n    \"key\": \"value\"\n  },\n  \"has_secret\": true,\n  \"headers\": {\n    \"key\": \"value\"\n  },\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"url\": \"url\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "5845eabf-1c99-42fe-9bfd-73cfc6210b5f",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "eac17566-d808-4777-bfe3-19cafc80e760",
+      "name": "Delete webhook - default",
+      "request": {
+        "urlPathTemplate": "/v1/webhooks/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "eac17566-d808-4777-bfe3-19cafc80e760",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "4d9a1dba-c70f-4386-8913-bf0a0509a8d7",
+      "name": "Test webhook - default",
+      "request": {
+        "urlPathTemplate": "/v1/webhooks/{id}/test",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "4d9a1dba-c70f-4386-8913-bf0a0509a8d7",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "3c2d8a55-683d-476b-a8d3-b057dc238aa7",
+      "name": "Login - default",
+      "request": {
+        "urlPathTemplate": "/v1/auth/login",
+        "method": "POST"
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/LoginOutputBody.json\",\n  \"access_token\": \"access_token\",\n  \"account\": {\n    \"$schema\": \"https://api.boltix.app/schemas/IdentityAccountResponse.json\",\n    \"active\": true,\n    \"available\": true,\n    \"config\": {\n      \"key\": \"value\"\n    },\n    \"created\": \"2024-01-15T09:30:00Z\",\n    \"display_name\": \"display_name\",\n    \"email\": \"email\",\n    \"id\": \"id\",\n    \"idp_type\": \"idp_type\",\n    \"modified\": \"2024-01-15T09:30:00Z\",\n    \"organization_id\": \"organization_id\",\n    \"role_id\": \"role_id\",\n    \"super_admin\": true\n  },\n  \"refresh_token\": \"refresh_token\",\n  \"token_type\": \"token_type\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3c2d8a55-683d-476b-a8d3-b057dc238aa7",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "67c90d54-d113-4cfb-a7e0-9cd4d3513e19",
+      "name": "Refresh tokens - default",
+      "request": {
+        "urlPathTemplate": "/v1/auth/refresh",
+        "method": "POST"
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/RefreshOutputBody.json\",\n  \"access_token\": \"access_token\",\n  \"refresh_token\": \"refresh_token\",\n  \"token_type\": \"token_type\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "67c90d54-d113-4cfb-a7e0-9cd4d3513e19",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "a5494e75-4e76-45a1-bb28-f2a5af106de7",
+      "name": "Register - default",
+      "request": {
+        "urlPathTemplate": "/v1/auth/register",
+        "method": "POST"
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/RegisterOutputBody.json\",\n  \"account\": {\n    \"$schema\": \"https://api.boltix.app/schemas/IdentityAccountResponse.json\",\n    \"active\": true,\n    \"available\": true,\n    \"config\": {\n      \"key\": \"value\"\n    },\n    \"created\": \"2024-01-15T09:30:00Z\",\n    \"display_name\": \"display_name\",\n    \"email\": \"email\",\n    \"id\": \"id\",\n    \"idp_type\": \"idp_type\",\n    \"modified\": \"2024-01-15T09:30:00Z\",\n    \"organization_id\": \"organization_id\",\n    \"role_id\": \"role_id\",\n    \"super_admin\": true\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "a5494e75-4e76-45a1-bb28-f2a5af106de7",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "187dc58a-d003-4d98-b6c3-606e49c3eb08",
+      "name": "Get automation config - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/config",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AutomationConfigResponse.json\",\n  \"ai_enabled\": true,\n  \"ai_model\": \"ai_model\",\n  \"ai_provider\": \"ai_provider\",\n  \"ai_system_prompt\": \"ai_system_prompt\",\n  \"allow_queue_pickup\": true,\n  \"assign_to_same_agent\": true,\n  \"business_hours\": {\n    \"key\": \"value\"\n  },\n  \"business_hours_enabled\": true,\n  \"channel_name\": \"channel_name\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"default_response\": \"default_response\",\n  \"enabled\": true,\n  \"excluded_numbers\": {\n    \"key\": \"value\"\n  },\n  \"fallback_buttons\": {\n    \"key\": \"value\"\n  },\n  \"fallback_message\": \"fallback_message\",\n  \"greeting_buttons\": {\n    \"key\": \"value\"\n  },\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"out_of_hours_message\": \"out_of_hours_message\",\n  \"session_timeout_mins\": 1000000,\n  \"sla_enabled\": true,\n  \"sla_resolution_minutes\": 1000000,\n  \"sla_response_minutes\": 1000000\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "187dc58a-d003-4d98-b6c3-606e49c3eb08",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "12da26f6-4209-4504-a96c-2edf01dc573e",
+      "name": "Update automation config - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/config",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AutomationConfigResponse.json\",\n  \"ai_enabled\": true,\n  \"ai_model\": \"ai_model\",\n  \"ai_provider\": \"ai_provider\",\n  \"ai_system_prompt\": \"ai_system_prompt\",\n  \"allow_queue_pickup\": true,\n  \"assign_to_same_agent\": true,\n  \"business_hours\": {\n    \"key\": \"value\"\n  },\n  \"business_hours_enabled\": true,\n  \"channel_name\": \"channel_name\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"default_response\": \"default_response\",\n  \"enabled\": true,\n  \"excluded_numbers\": {\n    \"key\": \"value\"\n  },\n  \"fallback_buttons\": {\n    \"key\": \"value\"\n  },\n  \"fallback_message\": \"fallback_message\",\n  \"greeting_buttons\": {\n    \"key\": \"value\"\n  },\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"out_of_hours_message\": \"out_of_hours_message\",\n  \"session_timeout_mins\": 1000000,\n  \"sla_enabled\": true,\n  \"sla_resolution_minutes\": 1000000,\n  \"sla_response_minutes\": 1000000\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "12da26f6-4209-4504-a96c-2edf01dc573e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "a9125334-cd46-4b39-a0b7-c1aedb96dbc6",
+      "name": "List triggers - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/triggers",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListTriggersOutputBody.json\",\n  \"triggers\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/AutomationTriggerResponse.json\",\n      \"active_from\": \"2024-01-15T09:30:00Z\",\n      \"active_until\": \"2024-01-15T09:30:00Z\",\n      \"case_sensitive\": true,\n      \"channel_name\": \"channel_name\",\n      \"conditions\": \"conditions\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"created_by\": \"created_by\",\n      \"enabled\": true,\n      \"id\": \"id\",\n      \"keywords\": {\n        \"key\": \"value\"\n      },\n      \"match_type\": \"match_type\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"priority\": 1000000,\n      \"response_content\": {\n        \"key\": \"value\"\n      },\n      \"response_type\": \"response_type\",\n      \"updated_by\": \"updated_by\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "a9125334-cd46-4b39-a0b7-c1aedb96dbc6",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "53c27976-e158-48db-b9f8-b79768303d0c",
+      "name": "Create trigger - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/triggers",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AutomationTriggerResponse.json\",\n  \"active_from\": \"2024-01-15T09:30:00Z\",\n  \"active_until\": \"2024-01-15T09:30:00Z\",\n  \"case_sensitive\": true,\n  \"channel_name\": \"channel_name\",\n  \"conditions\": \"conditions\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"enabled\": true,\n  \"id\": \"id\",\n  \"keywords\": {\n    \"key\": \"value\"\n  },\n  \"match_type\": \"match_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"priority\": 1000000,\n  \"response_content\": {\n    \"key\": \"value\"\n  },\n  \"response_type\": \"response_type\",\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "53c27976-e158-48db-b9f8-b79768303d0c",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "22fcd170-d277-4bc1-aa31-11a1b0416a7d",
+      "name": "Get trigger - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/triggers/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AutomationTriggerResponse.json\",\n  \"active_from\": \"2024-01-15T09:30:00Z\",\n  \"active_until\": \"2024-01-15T09:30:00Z\",\n  \"case_sensitive\": true,\n  \"channel_name\": \"channel_name\",\n  \"conditions\": \"conditions\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"enabled\": true,\n  \"id\": \"id\",\n  \"keywords\": {\n    \"key\": \"value\"\n  },\n  \"match_type\": \"match_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"priority\": 1000000,\n  \"response_content\": {\n    \"key\": \"value\"\n  },\n  \"response_type\": \"response_type\",\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "22fcd170-d277-4bc1-aa31-11a1b0416a7d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "34fecd4c-c6da-4298-ad15-d16729b97a1b",
+      "name": "Update trigger - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/triggers/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AutomationTriggerResponse.json\",\n  \"active_from\": \"2024-01-15T09:30:00Z\",\n  \"active_until\": \"2024-01-15T09:30:00Z\",\n  \"case_sensitive\": true,\n  \"channel_name\": \"channel_name\",\n  \"conditions\": \"conditions\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"enabled\": true,\n  \"id\": \"id\",\n  \"keywords\": {\n    \"key\": \"value\"\n  },\n  \"match_type\": \"match_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"priority\": 1000000,\n  \"response_content\": {\n    \"key\": \"value\"\n  },\n  \"response_type\": \"response_type\",\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "34fecd4c-c6da-4298-ad15-d16729b97a1b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f8f43903-7d64-46fc-97a7-635df30900de",
+      "name": "Delete trigger - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/triggers/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f8f43903-7d64-46fc-97a7-635df30900de",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "035ee3ec-2110-4007-81c7-846f10027981",
+      "name": "List workflows - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/workflows",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListWorkflowsOutputBody.json\",\n  \"workflows\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/AutomationWorkflowResponse.json\",\n      \"cancel_keywords\": {\n        \"key\": \"value\"\n      },\n      \"channel_name\": \"channel_name\",\n      \"completion_config\": {\n        \"key\": \"value\"\n      },\n      \"completion_message\": \"completion_message\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"created_by\": \"created_by\",\n      \"description\": \"description\",\n      \"enabled\": true,\n      \"graph\": {\n        \"key\": \"value\"\n      },\n      \"id\": \"id\",\n      \"initial_message\": \"initial_message\",\n      \"initial_message_type\": \"initial_message_type\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"on_complete_action\": \"on_complete_action\",\n      \"organization_id\": \"organization_id\",\n      \"panel_config\": {\n        \"key\": \"value\"\n      },\n      \"timeout_message\": \"timeout_message\",\n      \"trigger_button_id\": \"trigger_button_id\",\n      \"trigger_keywords\": {\n        \"key\": \"value\"\n      },\n      \"updated_by\": \"updated_by\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "035ee3ec-2110-4007-81c7-846f10027981",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "e4083782-31e6-487a-b6c2-b39ccb8ed408",
+      "name": "Create workflow - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/workflows",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AutomationWorkflowResponse.json\",\n  \"cancel_keywords\": {\n    \"key\": \"value\"\n  },\n  \"channel_name\": \"channel_name\",\n  \"completion_config\": {\n    \"key\": \"value\"\n  },\n  \"completion_message\": \"completion_message\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"description\": \"description\",\n  \"enabled\": true,\n  \"graph\": {\n    \"key\": \"value\"\n  },\n  \"id\": \"id\",\n  \"initial_message\": \"initial_message\",\n  \"initial_message_type\": \"initial_message_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"on_complete_action\": \"on_complete_action\",\n  \"organization_id\": \"organization_id\",\n  \"panel_config\": {\n    \"key\": \"value\"\n  },\n  \"timeout_message\": \"timeout_message\",\n  \"trigger_button_id\": \"trigger_button_id\",\n  \"trigger_keywords\": {\n    \"key\": \"value\"\n  },\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e4083782-31e6-487a-b6c2-b39ccb8ed408",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "e641ee03-0d02-4d4e-b13f-f1448065a85a",
+      "name": "Get workflow - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/workflows/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AutomationWorkflowResponse.json\",\n  \"cancel_keywords\": {\n    \"key\": \"value\"\n  },\n  \"channel_name\": \"channel_name\",\n  \"completion_config\": {\n    \"key\": \"value\"\n  },\n  \"completion_message\": \"completion_message\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"description\": \"description\",\n  \"enabled\": true,\n  \"graph\": {\n    \"key\": \"value\"\n  },\n  \"id\": \"id\",\n  \"initial_message\": \"initial_message\",\n  \"initial_message_type\": \"initial_message_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"on_complete_action\": \"on_complete_action\",\n  \"organization_id\": \"organization_id\",\n  \"panel_config\": {\n    \"key\": \"value\"\n  },\n  \"timeout_message\": \"timeout_message\",\n  \"trigger_button_id\": \"trigger_button_id\",\n  \"trigger_keywords\": {\n    \"key\": \"value\"\n  },\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e641ee03-0d02-4d4e-b13f-f1448065a85a",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "e9c03410-087a-413d-9f4f-0be7c7402f8e",
+      "name": "Update workflow - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/workflows/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AutomationWorkflowResponse.json\",\n  \"cancel_keywords\": {\n    \"key\": \"value\"\n  },\n  \"channel_name\": \"channel_name\",\n  \"completion_config\": {\n    \"key\": \"value\"\n  },\n  \"completion_message\": \"completion_message\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"description\": \"description\",\n  \"enabled\": true,\n  \"graph\": {\n    \"key\": \"value\"\n  },\n  \"id\": \"id\",\n  \"initial_message\": \"initial_message\",\n  \"initial_message_type\": \"initial_message_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"on_complete_action\": \"on_complete_action\",\n  \"organization_id\": \"organization_id\",\n  \"panel_config\": {\n    \"key\": \"value\"\n  },\n  \"timeout_message\": \"timeout_message\",\n  \"trigger_button_id\": \"trigger_button_id\",\n  \"trigger_keywords\": {\n    \"key\": \"value\"\n  },\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e9c03410-087a-413d-9f4f-0be7c7402f8e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "4ca1fe73-fc04-463e-83c5-f364f853087b",
+      "name": "Delete workflow - default",
+      "request": {
+        "urlPathTemplate": "/v1/automation/workflows/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "4ca1fe73-fc04-463e-83c5-f364f853087b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "aea787eb-4924-46d9-912b-1b7cbd5d4f57",
+      "name": "List campaigns - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListCampaignsOutputBody.json\",\n  \"campaigns\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/CampaignResponse.json\",\n      \"channel_name\": \"channel_name\",\n      \"completed_at\": \"2024-01-15T09:30:00Z\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"created_by\": \"created_by\",\n      \"delivered_count\": 1000000,\n      \"failed_count\": 1000000,\n      \"header_media_filename\": \"header_media_filename\",\n      \"header_media_id\": \"header_media_id\",\n      \"header_media_local_path\": \"header_media_local_path\",\n      \"header_media_mime_type\": \"header_media_mime_type\",\n      \"id\": \"id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"read_count\": 1000000,\n      \"scheduled_at\": \"2024-01-15T09:30:00Z\",\n      \"sent_count\": 1000000,\n      \"started_at\": \"2024-01-15T09:30:00Z\",\n      \"status\": \"status\",\n      \"template_id\": \"template_id\",\n      \"total_recipients\": 1000000,\n      \"updated_by\": \"updated_by\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "aea787eb-4924-46d9-912b-1b7cbd5d4f57",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "563122b1-485f-412c-919a-abdb463128d5",
+      "name": "Create campaign - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/CampaignResponse.json\",\n  \"channel_name\": \"channel_name\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"delivered_count\": 1000000,\n  \"failed_count\": 1000000,\n  \"header_media_filename\": \"header_media_filename\",\n  \"header_media_id\": \"header_media_id\",\n  \"header_media_local_path\": \"header_media_local_path\",\n  \"header_media_mime_type\": \"header_media_mime_type\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"read_count\": 1000000,\n  \"scheduled_at\": \"2024-01-15T09:30:00Z\",\n  \"sent_count\": 1000000,\n  \"started_at\": \"2024-01-15T09:30:00Z\",\n  \"status\": \"status\",\n  \"template_id\": \"template_id\",\n  \"total_recipients\": 1000000,\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "563122b1-485f-412c-919a-abdb463128d5",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "9aa48d00-0607-4fad-b89e-5e425b2b3411",
+      "name": "Get campaign - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/CampaignResponse.json\",\n  \"channel_name\": \"channel_name\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"delivered_count\": 1000000,\n  \"failed_count\": 1000000,\n  \"header_media_filename\": \"header_media_filename\",\n  \"header_media_id\": \"header_media_id\",\n  \"header_media_local_path\": \"header_media_local_path\",\n  \"header_media_mime_type\": \"header_media_mime_type\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"read_count\": 1000000,\n  \"scheduled_at\": \"2024-01-15T09:30:00Z\",\n  \"sent_count\": 1000000,\n  \"started_at\": \"2024-01-15T09:30:00Z\",\n  \"status\": \"status\",\n  \"template_id\": \"template_id\",\n  \"total_recipients\": 1000000,\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "9aa48d00-0607-4fad-b89e-5e425b2b3411",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "25c29f91-1912-45b7-8b73-9de4a5c744b7",
+      "name": "Update campaign - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/CampaignResponse.json\",\n  \"channel_name\": \"channel_name\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"delivered_count\": 1000000,\n  \"failed_count\": 1000000,\n  \"header_media_filename\": \"header_media_filename\",\n  \"header_media_id\": \"header_media_id\",\n  \"header_media_local_path\": \"header_media_local_path\",\n  \"header_media_mime_type\": \"header_media_mime_type\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"read_count\": 1000000,\n  \"scheduled_at\": \"2024-01-15T09:30:00Z\",\n  \"sent_count\": 1000000,\n  \"started_at\": \"2024-01-15T09:30:00Z\",\n  \"status\": \"status\",\n  \"template_id\": \"template_id\",\n  \"total_recipients\": 1000000,\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "25c29f91-1912-45b7-8b73-9de4a5c744b7",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "679a8629-5a48-426d-bbbf-561e206e948c",
+      "name": "Delete campaign - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "679a8629-5a48-426d-bbbf-561e206e948c",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "dc5d14fd-7865-4238-bfd8-bbc06cff77e1",
+      "name": "Cancel campaign - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns/{id}/cancel",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "dc5d14fd-7865-4238-bfd8-bbc06cff77e1",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "cb234f82-9075-4081-87e6-6ebf9230406e",
+      "name": "Pause campaign - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns/{id}/pause",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "cb234f82-9075-4081-87e6-6ebf9230406e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f1d80cf9-8d3a-48f1-9b6a-19bb5b77f01b",
+      "name": "List recipients - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns/{id}/recipients",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListRecipientsOutputBody.json\",\n  \"recipients\": [\n    {\n      \"campaign_id\": \"campaign_id\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"delivered_at\": \"2024-01-15T09:30:00Z\",\n      \"error_message\": \"error_message\",\n      \"header_params\": {\n        \"key\": \"value\"\n      },\n      \"id\": \"id\",\n      \"message_id\": \"message_id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"phone_number\": \"phone_number\",\n      \"read_at\": \"2024-01-15T09:30:00Z\",\n      \"recipient_name\": \"recipient_name\",\n      \"sent_at\": \"2024-01-15T09:30:00Z\",\n      \"status\": \"status\",\n      \"template_params\": {\n        \"key\": \"value\"\n      },\n      \"whatsapp_message_id\": \"whatsapp_message_id\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f1d80cf9-8d3a-48f1-9b6a-19bb5b77f01b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "bcfab0a1-7409-4227-8f4f-41e68fbc1eba",
+      "name": "Add recipients - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns/{id}/recipients",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AddRecipientsOutputBody.json\",\n  \"recipients\": [\n    {\n      \"campaign_id\": \"campaign_id\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"delivered_at\": \"2024-01-15T09:30:00Z\",\n      \"error_message\": \"error_message\",\n      \"header_params\": {\n        \"key\": \"value\"\n      },\n      \"id\": \"id\",\n      \"message_id\": \"message_id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"phone_number\": \"phone_number\",\n      \"read_at\": \"2024-01-15T09:30:00Z\",\n      \"recipient_name\": \"recipient_name\",\n      \"sent_at\": \"2024-01-15T09:30:00Z\",\n      \"status\": \"status\",\n      \"template_params\": {\n        \"key\": \"value\"\n      },\n      \"whatsapp_message_id\": \"whatsapp_message_id\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "bcfab0a1-7409-4227-8f4f-41e68fbc1eba",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "fc1b9829-e1d4-4bf7-b92f-7e1bdc5f0af3",
+      "name": "Start campaign - default",
+      "request": {
+        "urlPathTemplate": "/v1/campaigns/{id}/start",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "fc1b9829-e1d4-4bf7-b92f-7e1bdc5f0af3",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "3c1eae35-fb0f-4d9a-80b9-bcf34c0bd919",
+      "name": "List channels - default",
+      "request": {
+        "urlPathTemplate": "/v1/channels",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListChannelsOutputBody.json\",\n  \"channels\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/ChannelResponse.json\",\n      \"api_version\": \"api_version\",\n      \"app_id\": \"app_id\",\n      \"auto_read\": true,\n      \"business_id\": \"business_id\",\n      \"config\": {\n        \"key\": \"value\"\n      },\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"id\": \"id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"phone_id\": \"phone_id\",\n      \"primary_inbound\": true,\n      \"primary_outbound\": true,\n      \"status\": \"active\",\n      \"verify_token\": \"verify_token\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3c1eae35-fb0f-4d9a-80b9-bcf34c0bd919",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "b8914455-2462-4d63-a2ef-c507c6f84b3b",
+      "name": "Create channel - default",
+      "request": {
+        "urlPathTemplate": "/v1/channels",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ChannelResponse.json\",\n  \"api_version\": \"api_version\",\n  \"app_id\": \"app_id\",\n  \"auto_read\": true,\n  \"business_id\": \"business_id\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"phone_id\": \"phone_id\",\n  \"primary_inbound\": true,\n  \"primary_outbound\": true,\n  \"status\": \"active\",\n  \"verify_token\": \"verify_token\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b8914455-2462-4d63-a2ef-c507c6f84b3b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "3b96ce74-4e73-48bd-8155-1f9212ebc012",
+      "name": "Get channel - default",
+      "request": {
+        "urlPathTemplate": "/v1/channels/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ChannelResponse.json\",\n  \"api_version\": \"api_version\",\n  \"app_id\": \"app_id\",\n  \"auto_read\": true,\n  \"business_id\": \"business_id\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"phone_id\": \"phone_id\",\n  \"primary_inbound\": true,\n  \"primary_outbound\": true,\n  \"status\": \"active\",\n  \"verify_token\": \"verify_token\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3b96ce74-4e73-48bd-8155-1f9212ebc012",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "78c78e16-6786-496f-afa9-4a4802899ec4",
+      "name": "Update channel - default",
+      "request": {
+        "urlPathTemplate": "/v1/channels/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ChannelResponse.json\",\n  \"api_version\": \"api_version\",\n  \"app_id\": \"app_id\",\n  \"auto_read\": true,\n  \"business_id\": \"business_id\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"phone_id\": \"phone_id\",\n  \"primary_inbound\": true,\n  \"primary_outbound\": true,\n  \"status\": \"active\",\n  \"verify_token\": \"verify_token\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "78c78e16-6786-496f-afa9-4a4802899ec4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "360ff5a7-3846-4903-b4ce-fa74e3b9ca08",
+      "name": "Delete channel - default",
+      "request": {
+        "urlPathTemplate": "/v1/channels/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "360ff5a7-3846-4903-b4ce-fa74e3b9ca08",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "47510876-5e59-4536-b8f4-fe67e3439b8e",
+      "name": "List contacts - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListContactsOutputBody.json\",\n  \"contacts\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/ContactResponse.json\",\n      \"assigned_to\": \"assigned_to\",\n      \"avatar_url\": \"avatar_url\",\n      \"channel_name\": \"channel_name\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"display_name\": \"display_name\",\n      \"id\": \"id\",\n      \"last_activity\": \"2024-01-15T09:30:00Z\",\n      \"last_inbound\": \"2024-01-15T09:30:00Z\",\n      \"last_preview\": \"last_preview\",\n      \"marketing_optout\": true,\n      \"metadata\": {\n        \"key\": \"value\"\n      },\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"organization_id\": \"organization_id\",\n      \"phone_number\": \"phone_number\",\n      \"read\": true,\n      \"tags\": {\n        \"key\": \"value\"\n      }\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "47510876-5e59-4536-b8f4-fe67e3439b8e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "b86e06fb-19fa-4f86-bdd4-946e2d0dcbf2",
+      "name": "Create contact - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ContactResponse.json\",\n  \"assigned_to\": \"assigned_to\",\n  \"avatar_url\": \"avatar_url\",\n  \"channel_name\": \"channel_name\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_name\": \"display_name\",\n  \"id\": \"id\",\n  \"last_activity\": \"2024-01-15T09:30:00Z\",\n  \"last_inbound\": \"2024-01-15T09:30:00Z\",\n  \"last_preview\": \"last_preview\",\n  \"marketing_optout\": true,\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"phone_number\": \"phone_number\",\n  \"read\": true,\n  \"tags\": {\n    \"key\": \"value\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b86e06fb-19fa-4f86-bdd4-946e2d0dcbf2",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "56589c9d-1f45-4fb9-8534-199ebe52a020",
+      "name": "Get contact - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ContactResponse.json\",\n  \"assigned_to\": \"assigned_to\",\n  \"avatar_url\": \"avatar_url\",\n  \"channel_name\": \"channel_name\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_name\": \"display_name\",\n  \"id\": \"id\",\n  \"last_activity\": \"2024-01-15T09:30:00Z\",\n  \"last_inbound\": \"2024-01-15T09:30:00Z\",\n  \"last_preview\": \"last_preview\",\n  \"marketing_optout\": true,\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"phone_number\": \"phone_number\",\n  \"read\": true,\n  \"tags\": {\n    \"key\": \"value\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "56589c9d-1f45-4fb9-8534-199ebe52a020",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d5ae0e4f-81e9-4d59-b9ee-33ff98aca534",
+      "name": "Update contact - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ContactResponse.json\",\n  \"assigned_to\": \"assigned_to\",\n  \"avatar_url\": \"avatar_url\",\n  \"channel_name\": \"channel_name\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_name\": \"display_name\",\n  \"id\": \"id\",\n  \"last_activity\": \"2024-01-15T09:30:00Z\",\n  \"last_inbound\": \"2024-01-15T09:30:00Z\",\n  \"last_preview\": \"last_preview\",\n  \"marketing_optout\": true,\n  \"metadata\": {\n    \"key\": \"value\"\n  },\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"phone_number\": \"phone_number\",\n  \"read\": true,\n  \"tags\": {\n    \"key\": \"value\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d5ae0e4f-81e9-4d59-b9ee-33ff98aca534",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "287a8966-fb6c-4fcf-921d-ddf9f76253a9",
+      "name": "Delete contact - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "287a8966-fb6c-4fcf-921d-ddf9f76253a9",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "71ade8bd-4490-4317-ae80-18fd2526be53",
+      "name": "Assign contact - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts/{id}/assign",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "71ade8bd-4490-4317-ae80-18fd2526be53",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "57272e7f-d11e-4b02-91c4-1c62688e9e0b",
+      "name": "Mark contact read - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts/{id}/read",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "57272e7f-d11e-4b02-91c4-1c62688e9e0b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "383f132a-efb7-4cb0-8120-9033de61eea8",
+      "name": "Set contact tags - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts/{id}/tags",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "383f132a-efb7-4cb0-8120-9033de61eea8",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "0a48d18f-a9cd-4722-a221-559c8b0d609e",
+      "name": "List messages - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts/{id}/messages",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListMessagesOutputBody.json\",\n  \"messages\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/MessageResponse.json\",\n      \"body\": \"body\",\n      \"channel_name\": \"channel_name\",\n      \"contact_id\": \"contact_id\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"direction\": \"direction\",\n      \"error_text\": \"error_text\",\n      \"external_id\": \"external_id\",\n      \"id\": \"id\",\n      \"interactive\": {\n        \"key\": \"value\"\n      },\n      \"kind\": \"kind\",\n      \"media_name\": \"media_name\",\n      \"media_type\": \"media_type\",\n      \"media_url\": \"media_url\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"organization_id\": \"organization_id\",\n      \"reactions\": {\n        \"key\": \"value\"\n      },\n      \"reply_to\": \"reply_to\",\n      \"sent_by\": \"sent_by\",\n      \"status\": \"status\",\n      \"template_name\": \"template_name\",\n      \"template_params\": {\n        \"key\": \"value\"\n      }\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "0a48d18f-a9cd-4722-a221-559c8b0d609e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "5731e328-6731-46a1-82f6-982a660c9b93",
+      "name": "Send message - default",
+      "request": {
+        "urlPathTemplate": "/v1/contacts/{id}/messages",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/MessageResponse.json\",\n  \"body\": \"body\",\n  \"channel_name\": \"channel_name\",\n  \"contact_id\": \"contact_id\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"direction\": \"direction\",\n  \"error_text\": \"error_text\",\n  \"external_id\": \"external_id\",\n  \"id\": \"id\",\n  \"interactive\": {\n    \"key\": \"value\"\n  },\n  \"kind\": \"kind\",\n  \"media_name\": \"media_name\",\n  \"media_type\": \"media_type\",\n  \"media_url\": \"media_url\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"reactions\": {\n    \"key\": \"value\"\n  },\n  \"reply_to\": \"reply_to\",\n  \"sent_by\": \"sent_by\",\n  \"status\": \"status\",\n  \"template_name\": \"template_name\",\n  \"template_params\": {\n    \"key\": \"value\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "5731e328-6731-46a1-82f6-982a660c9b93",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d65b0672-933b-4689-abfb-581733fa6d00",
+      "name": "List audit events - default",
+      "request": {
+        "urlPathTemplate": "/v1/events",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListEventsOutputBody.json\",\n  \"events\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/EventResponse.json\",\n      \"account_id\": \"account_id\",\n      \"account_name\": \"account_name\",\n      \"action\": \"action\",\n      \"changes\": {\n        \"key\": \"value\"\n      },\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"id\": \"id\",\n      \"organization_id\": \"organization_id\",\n      \"resource_id\": \"resource_id\",\n      \"resource_type\": \"resource_type\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d65b0672-933b-4689-abfb-581733fa6d00",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "15d3d999-985f-4e75-8ec9-0a5ab480dc95",
+      "name": "Get audit event - default",
+      "request": {
+        "urlPathTemplate": "/v1/events/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/EventResponse.json\",\n  \"account_id\": \"account_id\",\n  \"account_name\": \"account_name\",\n  \"action\": \"action\",\n  \"changes\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"organization_id\": \"organization_id\",\n  \"resource_id\": \"resource_id\",\n  \"resource_type\": \"resource_type\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "15d3d999-985f-4e75-8ec9-0a5ab480dc95",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f77e29b1-a2d9-4187-9631-ef84502b0db3",
+      "name": "List panels - default",
+      "request": {
+        "urlPathTemplate": "/v1/insights/panels",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListPanelsOutputBody.json\",\n  \"panels\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/PanelResponse.json\",\n      \"account_id\": \"account_id\",\n      \"chart_type\": \"chart_type\",\n      \"color\": \"color\",\n      \"config\": {\n        \"key\": \"value\"\n      },\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"data_source\": \"data_source\",\n      \"description\": \"description\",\n      \"display_order\": 1000000,\n      \"display_type\": \"display_type\",\n      \"field\": \"field\",\n      \"filters\": [\n        {\n          \"field\": \"field\",\n          \"operator\": \"operator\",\n          \"value\": \"value\"\n        }\n      ],\n      \"grid_h\": 1000000,\n      \"grid_w\": 1000000,\n      \"grid_x\": 1000000,\n      \"grid_y\": 1000000,\n      \"group_by_field\": \"group_by_field\",\n      \"id\": \"id\",\n      \"is_default\": true,\n      \"is_shared\": true,\n      \"metric\": \"metric\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"show_change\": true,\n      \"size\": \"size\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f77e29b1-a2d9-4187-9631-ef84502b0db3",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "978bfc48-49bf-4515-be41-44b333cea2d9",
+      "name": "Create panel - default",
+      "request": {
+        "urlPathTemplate": "/v1/insights/panels",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/PanelResponse.json\",\n  \"account_id\": \"account_id\",\n  \"chart_type\": \"chart_type\",\n  \"color\": \"color\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"data_source\": \"data_source\",\n  \"description\": \"description\",\n  \"display_order\": 1000000,\n  \"display_type\": \"display_type\",\n  \"field\": \"field\",\n  \"filters\": [\n    {\n      \"field\": \"field\",\n      \"operator\": \"operator\",\n      \"value\": \"value\"\n    }\n  ],\n  \"grid_h\": 1000000,\n  \"grid_w\": 1000000,\n  \"grid_x\": 1000000,\n  \"grid_y\": 1000000,\n  \"group_by_field\": \"group_by_field\",\n  \"id\": \"id\",\n  \"is_default\": true,\n  \"is_shared\": true,\n  \"metric\": \"metric\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"show_change\": true,\n  \"size\": \"size\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "978bfc48-49bf-4515-be41-44b333cea2d9",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "c16b6274-e781-43fe-9ca5-8c281b88b77d",
+      "name": "Get panel - default",
+      "request": {
+        "urlPathTemplate": "/v1/insights/panels/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/PanelResponse.json\",\n  \"account_id\": \"account_id\",\n  \"chart_type\": \"chart_type\",\n  \"color\": \"color\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"data_source\": \"data_source\",\n  \"description\": \"description\",\n  \"display_order\": 1000000,\n  \"display_type\": \"display_type\",\n  \"field\": \"field\",\n  \"filters\": [\n    {\n      \"field\": \"field\",\n      \"operator\": \"operator\",\n      \"value\": \"value\"\n    }\n  ],\n  \"grid_h\": 1000000,\n  \"grid_w\": 1000000,\n  \"grid_x\": 1000000,\n  \"grid_y\": 1000000,\n  \"group_by_field\": \"group_by_field\",\n  \"id\": \"id\",\n  \"is_default\": true,\n  \"is_shared\": true,\n  \"metric\": \"metric\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"show_change\": true,\n  \"size\": \"size\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "c16b6274-e781-43fe-9ca5-8c281b88b77d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "25ee0981-fd35-4752-9972-a4ab6c2bf1bc",
+      "name": "Update panel - default",
+      "request": {
+        "urlPathTemplate": "/v1/insights/panels/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/PanelResponse.json\",\n  \"account_id\": \"account_id\",\n  \"chart_type\": \"chart_type\",\n  \"color\": \"color\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"data_source\": \"data_source\",\n  \"description\": \"description\",\n  \"display_order\": 1000000,\n  \"display_type\": \"display_type\",\n  \"field\": \"field\",\n  \"filters\": [\n    {\n      \"field\": \"field\",\n      \"operator\": \"operator\",\n      \"value\": \"value\"\n    }\n  ],\n  \"grid_h\": 1000000,\n  \"grid_w\": 1000000,\n  \"grid_x\": 1000000,\n  \"grid_y\": 1000000,\n  \"group_by_field\": \"group_by_field\",\n  \"id\": \"id\",\n  \"is_default\": true,\n  \"is_shared\": true,\n  \"metric\": \"metric\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"show_change\": true,\n  \"size\": \"size\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "25ee0981-fd35-4752-9972-a4ab6c2bf1bc",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "414cedc3-bc40-4cd4-9505-33ed2e244c53",
+      "name": "Delete panel - default",
+      "request": {
+        "urlPathTemplate": "/v1/insights/panels/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "414cedc3-bc40-4cd4-9505-33ed2e244c53",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "15fefaa4-3955-4b28-9765-7eb52714e70e",
+      "name": "Get panel data - default",
+      "request": {
+        "urlPathTemplate": "/v1/insights/panels/{id}/data",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/PanelDataResponse.json\",\n  \"change\": 1.1,\n  \"chart_data\": [\n    {\n      \"label\": \"label\",\n      \"value\": 1.1\n    }\n  ],\n  \"previous_value\": 1.1,\n  \"value\": 1.1\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "15fefaa4-3955-4b28-9765-7eb52714e70e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f099b4e2-cec6-4381-abe3-3ff321d134c2",
+      "name": "List contexts - default",
+      "request": {
+        "urlPathTemplate": "/v1/intelligence/contexts",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListContextsOutputBody.json\",\n  \"contexts\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/IntelligenceContextResponse.json\",\n      \"api_config\": {\n        \"key\": \"value\"\n      },\n      \"channel_name\": \"channel_name\",\n      \"context_type\": \"static\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"created_by\": \"created_by\",\n      \"id\": \"id\",\n      \"is_enabled\": true,\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"priority\": 1000000,\n      \"static_content\": \"static_content\",\n      \"trigger_keywords\": [\n        \"trigger_keywords\"\n      ],\n      \"updated_by\": \"updated_by\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f099b4e2-cec6-4381-abe3-3ff321d134c2",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "e851fa4a-d54e-430b-a3c9-c4497a4afc92",
+      "name": "Create context - default",
+      "request": {
+        "urlPathTemplate": "/v1/intelligence/contexts",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/IntelligenceContextResponse.json\",\n  \"api_config\": {\n    \"key\": \"value\"\n  },\n  \"channel_name\": \"channel_name\",\n  \"context_type\": \"static\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"id\": \"id\",\n  \"is_enabled\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"priority\": 1000000,\n  \"static_content\": \"static_content\",\n  \"trigger_keywords\": [\n    \"trigger_keywords\"\n  ],\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e851fa4a-d54e-430b-a3c9-c4497a4afc92",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "ee61ea18-7742-48f7-ad12-8786a541c908",
+      "name": "Get context - default",
+      "request": {
+        "urlPathTemplate": "/v1/intelligence/contexts/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/IntelligenceContextResponse.json\",\n  \"api_config\": {\n    \"key\": \"value\"\n  },\n  \"channel_name\": \"channel_name\",\n  \"context_type\": \"static\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"id\": \"id\",\n  \"is_enabled\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"priority\": 1000000,\n  \"static_content\": \"static_content\",\n  \"trigger_keywords\": [\n    \"trigger_keywords\"\n  ],\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "ee61ea18-7742-48f7-ad12-8786a541c908",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f72e3ce4-a27e-4b02-b4f4-4649d676ab9f",
+      "name": "Update context - default",
+      "request": {
+        "urlPathTemplate": "/v1/intelligence/contexts/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/IntelligenceContextResponse.json\",\n  \"api_config\": {\n    \"key\": \"value\"\n  },\n  \"channel_name\": \"channel_name\",\n  \"context_type\": \"static\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"id\": \"id\",\n  \"is_enabled\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"priority\": 1000000,\n  \"static_content\": \"static_content\",\n  \"trigger_keywords\": [\n    \"trigger_keywords\"\n  ],\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f72e3ce4-a27e-4b02-b4f4-4649d676ab9f",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "688729e8-cb08-43b8-a424-bcafe7b63ff3",
+      "name": "Delete context - default",
+      "request": {
+        "urlPathTemplate": "/v1/intelligence/contexts/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "688729e8-cb08-43b8-a424-bcafe7b63ff3",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "16f449d1-a8b6-4f34-b1dd-9053b5f9f818",
+      "name": "Create media download URL - default",
+      "request": {
+        "urlPathTemplate": "/v1/media/download-url",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/CreateDownloadURLOutputBody.json\",\n  \"download_url\": \"download_url\",\n  \"expires_in\": 1000000\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "16f449d1-a8b6-4f34-b1dd-9053b5f9f818",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "7ef76d1f-f804-409b-a8a0-8a151605dcee",
+      "name": "Create media upload URL - default",
+      "request": {
+        "urlPathTemplate": "/v1/media/upload-url",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/CreateUploadURLOutputBody.json\",\n  \"expires_in\": 1000000,\n  \"key\": \"key\",\n  \"upload_url\": \"upload_url\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "7ef76d1f-f804-409b-a8a0-8a151605dcee",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "a9cfccab-980c-451e-b886-fde51c1c9165",
+      "name": "Get current organization - default",
+      "request": {
+        "urlPathTemplate": "/v1/organization",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/OrganizationResponse.json\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"slug\": \"slug\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "a9cfccab-980c-451e-b886-fde51c1c9165",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "836c8b9f-fe1b-46a0-bfba-8b2118d4c1a4",
+      "name": "List organizations - default",
+      "request": {
+        "urlPathTemplate": "/v1/organizations",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListOrganizationsOutputBody.json\",\n  \"organizations\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/OrganizationResponse.json\",\n      \"config\": {\n        \"key\": \"value\"\n      },\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"id\": \"id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"slug\": \"slug\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "836c8b9f-fe1b-46a0-bfba-8b2118d4c1a4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "36a5564e-79b1-4fc0-b7d5-56121419018c",
+      "name": "Create organization - default",
+      "request": {
+        "urlPathTemplate": "/v1/organizations",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/OrganizationResponse.json\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"slug\": \"slug\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "36a5564e-79b1-4fc0-b7d5-56121419018c",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "8143b81a-b3d4-4819-8451-a74c7f43c2ec",
+      "name": "List handoffs - default",
+      "request": {
+        "urlPathTemplate": "/v1/routing/handoffs",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListHandoffsOutputBody.json\",\n  \"handoffs\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/HandoffResponse.json\",\n      \"agent_id\": \"agent_id\",\n      \"breached\": true,\n      \"channel_name\": \"channel_name\",\n      \"contact_id\": \"contact_id\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"escalation_level\": 1000000,\n      \"first_response\": \"2024-01-15T09:30:00Z\",\n      \"id\": \"id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"notes\": \"notes\",\n      \"organization_id\": \"organization_id\",\n      \"phone_number\": \"phone_number\",\n      \"picked_up\": \"2024-01-15T09:30:00Z\",\n      \"resumed\": \"2024-01-15T09:30:00Z\",\n      \"resumed_by\": \"resumed_by\",\n      \"sla_resolution_deadline\": \"2024-01-15T09:30:00Z\",\n      \"sla_response_deadline\": \"2024-01-15T09:30:00Z\",\n      \"source\": \"source\",\n      \"status\": \"status\",\n      \"team_id\": \"team_id\",\n      \"transferred\": \"2024-01-15T09:30:00Z\",\n      \"transferred_by\": \"transferred_by\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "8143b81a-b3d4-4819-8451-a74c7f43c2ec",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "87c706fb-1136-4e29-b45d-ee138396d9a6",
+      "name": "Create handoff - default",
+      "request": {
+        "urlPathTemplate": "/v1/routing/handoffs",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/HandoffResponse.json\",\n  \"agent_id\": \"agent_id\",\n  \"breached\": true,\n  \"channel_name\": \"channel_name\",\n  \"contact_id\": \"contact_id\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"escalation_level\": 1000000,\n  \"first_response\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"notes\": \"notes\",\n  \"organization_id\": \"organization_id\",\n  \"phone_number\": \"phone_number\",\n  \"picked_up\": \"2024-01-15T09:30:00Z\",\n  \"resumed\": \"2024-01-15T09:30:00Z\",\n  \"resumed_by\": \"resumed_by\",\n  \"sla_resolution_deadline\": \"2024-01-15T09:30:00Z\",\n  \"sla_response_deadline\": \"2024-01-15T09:30:00Z\",\n  \"source\": \"source\",\n  \"status\": \"status\",\n  \"team_id\": \"team_id\",\n  \"transferred\": \"2024-01-15T09:30:00Z\",\n  \"transferred_by\": \"transferred_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "87c706fb-1136-4e29-b45d-ee138396d9a6",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "2ad8b291-485a-4ce4-a3f0-57f69765c6e4",
+      "name": "Pick next handoff - default",
+      "request": {
+        "urlPathTemplate": "/v1/routing/handoffs/pick",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/HandoffResponse.json\",\n  \"agent_id\": \"agent_id\",\n  \"breached\": true,\n  \"channel_name\": \"channel_name\",\n  \"contact_id\": \"contact_id\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"escalation_level\": 1000000,\n  \"first_response\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"notes\": \"notes\",\n  \"organization_id\": \"organization_id\",\n  \"phone_number\": \"phone_number\",\n  \"picked_up\": \"2024-01-15T09:30:00Z\",\n  \"resumed\": \"2024-01-15T09:30:00Z\",\n  \"resumed_by\": \"resumed_by\",\n  \"sla_resolution_deadline\": \"2024-01-15T09:30:00Z\",\n  \"sla_response_deadline\": \"2024-01-15T09:30:00Z\",\n  \"source\": \"source\",\n  \"status\": \"status\",\n  \"team_id\": \"team_id\",\n  \"transferred\": \"2024-01-15T09:30:00Z\",\n  \"transferred_by\": \"transferred_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "2ad8b291-485a-4ce4-a3f0-57f69765c6e4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f46dea80-cf07-447c-93f5-297807c39e41",
+      "name": "Assign handoff - default",
+      "request": {
+        "urlPathTemplate": "/v1/routing/handoffs/{id}/assign",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f46dea80-cf07-447c-93f5-297807c39e41",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "9a972143-4195-4a5f-a2b1-f1ce23c9d1bd",
+      "name": "Resume handoff - default",
+      "request": {
+        "urlPathTemplate": "/v1/routing/handoffs/{id}/resume",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "9a972143-4195-4a5f-a2b1-f1ce23c9d1bd",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "fa76890a-aeb6-453d-9f63-b6541c61d2f0",
+      "name": "List teams - default",
+      "request": {
+        "urlPathTemplate": "/v1/teams",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListTeamsOutputBody.json\",\n  \"teams\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/TeamResponse.json\",\n      \"active\": true,\n      \"assignment_strategy\": \"assignment_strategy\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"created_by\": \"created_by\",\n      \"description\": \"description\",\n      \"id\": \"id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"per_agent_timeout_secs\": 1000000,\n      \"updated_by\": \"updated_by\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "fa76890a-aeb6-453d-9f63-b6541c61d2f0",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "02521157-67fa-4f1e-851d-b6fd54e62082",
+      "name": "Create team - default",
+      "request": {
+        "urlPathTemplate": "/v1/teams",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/TeamResponse.json\",\n  \"active\": true,\n  \"assignment_strategy\": \"assignment_strategy\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"description\": \"description\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"per_agent_timeout_secs\": 1000000,\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "02521157-67fa-4f1e-851d-b6fd54e62082",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "e945488a-3062-4db7-8faa-a2bbf01b699a",
+      "name": "Get team - default",
+      "request": {
+        "urlPathTemplate": "/v1/teams/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/TeamResponse.json\",\n  \"active\": true,\n  \"assignment_strategy\": \"assignment_strategy\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"description\": \"description\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"per_agent_timeout_secs\": 1000000,\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e945488a-3062-4db7-8faa-a2bbf01b699a",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "83946e6e-224f-4313-9d94-e3f3e5b02d18",
+      "name": "Update team - default",
+      "request": {
+        "urlPathTemplate": "/v1/teams/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/TeamResponse.json\",\n  \"active\": true,\n  \"assignment_strategy\": \"assignment_strategy\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"description\": \"description\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"per_agent_timeout_secs\": 1000000,\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "83946e6e-224f-4313-9d94-e3f3e5b02d18",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "8392c96e-0069-42ab-8397-e50942419ca7",
+      "name": "Delete team - default",
+      "request": {
+        "urlPathTemplate": "/v1/teams/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "8392c96e-0069-42ab-8397-e50942419ca7",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "5ab10a34-08ce-4f08-b8d4-bf2a9045abd1",
+      "name": "List agents - default",
+      "request": {
+        "urlPathTemplate": "/v1/teams/{id}/agents",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListAgentsOutputBody.json\",\n  \"agents\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/AgentResponse.json\",\n      \"account_id\": \"account_id\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"id\": \"id\",\n      \"last_assigned\": \"2024-01-15T09:30:00Z\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"role\": \"role\",\n      \"team_id\": \"team_id\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "5ab10a34-08ce-4f08-b8d4-bf2a9045abd1",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "10f94562-9a8c-4e54-91ec-9bd7bd4acaa8",
+      "name": "Add agent to team - default",
+      "request": {
+        "urlPathTemplate": "/v1/teams/{id}/agents",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/AgentResponse.json\",\n  \"account_id\": \"account_id\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"last_assigned\": \"2024-01-15T09:30:00Z\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"role\": \"role\",\n  \"team_id\": \"team_id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "10f94562-9a8c-4e54-91ec-9bd7bd4acaa8",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "8bcbd617-d7c2-44a4-8e86-d9ac3c34789b",
+      "name": "Remove agent from team - default",
+      "request": {
+        "urlPathTemplate": "/v1/teams/{id}/agents/{agent_id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          },
+          "agent_id": {
+            "equalTo": "agent_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "8bcbd617-d7c2-44a4-8e86-d9ac3c34789b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "81fac56c-43e2-45a0-b3ce-18467eaff17d",
+      "name": "List snippets - default",
+      "request": {
+        "urlPathTemplate": "/v1/snippets",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListSnippetsOutputBody.json\",\n  \"snippets\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/SnippetResponse.json\",\n      \"buttons\": {\n        \"key\": \"value\"\n      },\n      \"category\": \"category\",\n      \"content\": \"content\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"created_by\": \"created_by\",\n      \"id\": \"id\",\n      \"is_active\": true,\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"shortcut\": \"shortcut\",\n      \"usage_count\": 1000000\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "81fac56c-43e2-45a0-b3ce-18467eaff17d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "5ff98fa9-c6e7-4f4a-8ee2-48a40f755dee",
+      "name": "Create snippet - default",
+      "request": {
+        "urlPathTemplate": "/v1/snippets",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/SnippetResponse.json\",\n  \"buttons\": {\n    \"key\": \"value\"\n  },\n  \"category\": \"category\",\n  \"content\": \"content\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"shortcut\": \"shortcut\",\n  \"usage_count\": 1000000\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "5ff98fa9-c6e7-4f4a-8ee2-48a40f755dee",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "78f63e0f-3b85-40e8-89e6-a0d0689c5a78",
+      "name": "Get snippet - default",
+      "request": {
+        "urlPathTemplate": "/v1/snippets/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/SnippetResponse.json\",\n  \"buttons\": {\n    \"key\": \"value\"\n  },\n  \"category\": \"category\",\n  \"content\": \"content\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"shortcut\": \"shortcut\",\n  \"usage_count\": 1000000\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "78f63e0f-3b85-40e8-89e6-a0d0689c5a78",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "35fd9406-fc8c-40a7-8b3d-42904d443d7b",
+      "name": "Update snippet - default",
+      "request": {
+        "urlPathTemplate": "/v1/snippets/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/SnippetResponse.json\",\n  \"buttons\": {\n    \"key\": \"value\"\n  },\n  \"category\": \"category\",\n  \"content\": \"content\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"shortcut\": \"shortcut\",\n  \"usage_count\": 1000000\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "35fd9406-fc8c-40a7-8b3d-42904d443d7b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "180d4c43-b30c-4d2e-be9a-728d2263b1cd",
+      "name": "Delete snippet - default",
+      "request": {
+        "urlPathTemplate": "/v1/snippets/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "180d4c43-b30c-4d2e-be9a-728d2263b1cd",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d1582058-4204-4e0a-a2af-421c1deb3748",
+      "name": "List stores - default",
+      "request": {
+        "urlPathTemplate": "/v1/stores",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListStoresOutputBody.json\",\n  \"stores\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/StoreResponse.json\",\n      \"channel_name\": \"channel_name\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"id\": \"id\",\n      \"is_active\": true,\n      \"meta_catalog_id\": \"meta_catalog_id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"removed\": \"2024-01-15T09:30:00Z\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d1582058-4204-4e0a-a2af-421c1deb3748",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "53c3eb82-4f9c-447a-9085-45992976f13a",
+      "name": "Create store - default",
+      "request": {
+        "urlPathTemplate": "/v1/stores",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/StoreResponse.json\",\n  \"channel_name\": \"channel_name\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"meta_catalog_id\": \"meta_catalog_id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"removed\": \"2024-01-15T09:30:00Z\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "53c3eb82-4f9c-447a-9085-45992976f13a",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "c2086db0-b633-438c-9854-dee13dc0afe9",
+      "name": "Get store - default",
+      "request": {
+        "urlPathTemplate": "/v1/stores/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/StoreResponse.json\",\n  \"channel_name\": \"channel_name\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"meta_catalog_id\": \"meta_catalog_id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"removed\": \"2024-01-15T09:30:00Z\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "c2086db0-b633-438c-9854-dee13dc0afe9",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "381d17d8-70b0-4681-94db-3f5dda7b0461",
+      "name": "Update store - default",
+      "request": {
+        "urlPathTemplate": "/v1/stores/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/StoreResponse.json\",\n  \"channel_name\": \"channel_name\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"is_active\": true,\n  \"meta_catalog_id\": \"meta_catalog_id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"removed\": \"2024-01-15T09:30:00Z\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "381d17d8-70b0-4681-94db-3f5dda7b0461",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "7a1417bf-9e50-4e0f-9e90-8091377b1e16",
+      "name": "Delete store - default",
+      "request": {
+        "urlPathTemplate": "/v1/stores/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "7a1417bf-9e50-4e0f-9e90-8091377b1e16",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "74dbc046-5642-416b-b4d8-97c355e101a6",
+      "name": "List products - default",
+      "request": {
+        "urlPathTemplate": "/v1/stores/{id}/products",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListProductsOutputBody.json\",\n  \"products\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/ProductResponse.json\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"currency\": \"currency\",\n      \"description\": \"description\",\n      \"id\": \"id\",\n      \"image_url\": \"image_url\",\n      \"is_active\": true,\n      \"meta_product_id\": \"meta_product_id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"price\": 1000000,\n      \"removed\": \"2024-01-15T09:30:00Z\",\n      \"retailer_id\": \"retailer_id\",\n      \"store_id\": \"store_id\",\n      \"url\": \"url\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "74dbc046-5642-416b-b4d8-97c355e101a6",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "70a9e9f1-f95f-493d-9eb6-aa76cd356ffe",
+      "name": "Create product - default",
+      "request": {
+        "urlPathTemplate": "/v1/stores/{id}/products",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ProductResponse.json\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"currency\": \"currency\",\n  \"description\": \"description\",\n  \"id\": \"id\",\n  \"image_url\": \"image_url\",\n  \"is_active\": true,\n  \"meta_product_id\": \"meta_product_id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"price\": 1000000,\n  \"removed\": \"2024-01-15T09:30:00Z\",\n  \"retailer_id\": \"retailer_id\",\n  \"store_id\": \"store_id\",\n  \"url\": \"url\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "70a9e9f1-f95f-493d-9eb6-aa76cd356ffe",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "e7758ec7-cad9-4353-bfa0-d06aa64b6676",
+      "name": "List tags - default",
+      "request": {
+        "urlPathTemplate": "/v1/tags",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListTagsOutputBody.json\",\n  \"tags\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/TagResponse.json\",\n      \"color\": \"color\",\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e7758ec7-cad9-4353-bfa0-d06aa64b6676",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "bdd05612-75ac-4c00-aef1-058c9c58f7fb",
+      "name": "Create tag - default",
+      "request": {
+        "urlPathTemplate": "/v1/tags",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/TagResponse.json\",\n  \"color\": \"color\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "bdd05612-75ac-4c00-aef1-058c9c58f7fb",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "b9bf2d2c-eff2-4674-bdc2-d65b8d056aa5",
+      "name": "Update tag - default",
+      "request": {
+        "urlPathTemplate": "/v1/tags/{name}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "name": {
+            "equalTo": "name"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/TagResponse.json\",\n  \"color\": \"color\",\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b9bf2d2c-eff2-4674-bdc2-d65b8d056aa5",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "9f3a36e4-b827-4a58-9e78-379ea80fe43c",
+      "name": "Delete tag - default",
+      "request": {
+        "urlPathTemplate": "/v1/tags/{name}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "name": {
+            "equalTo": "name"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "9f3a36e4-b827-4a58-9e78-379ea80fe43c",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "915d21b4-8be9-477b-91c3-5bce183af25b",
+      "name": "List templates - default",
+      "request": {
+        "urlPathTemplate": "/v1/templates",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/ListTemplatesOutputBody.json\",\n  \"templates\": [\n    {\n      \"$schema\": \"https://api.boltix.app/schemas/TemplateResponse.json\",\n      \"add_security_recommendation\": true,\n      \"body_content\": \"body_content\",\n      \"buttons\": {\n        \"key\": \"value\"\n      },\n      \"category\": \"category\",\n      \"channel_name\": \"channel_name\",\n      \"code_expiration_minutes\": 1000000,\n      \"created\": \"2024-01-15T09:30:00Z\",\n      \"created_by\": \"created_by\",\n      \"display_name\": \"display_name\",\n      \"footer_content\": \"footer_content\",\n      \"header_content\": \"header_content\",\n      \"header_type\": \"header_type\",\n      \"id\": \"id\",\n      \"language\": \"language\",\n      \"meta_template_id\": \"meta_template_id\",\n      \"modified\": \"2024-01-15T09:30:00Z\",\n      \"name\": \"name\",\n      \"organization_id\": \"organization_id\",\n      \"quality_rating\": \"quality_rating\",\n      \"sample_values\": {\n        \"key\": \"value\"\n      },\n      \"status\": \"status\",\n      \"updated_by\": \"updated_by\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "915d21b4-8be9-477b-91c3-5bce183af25b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "374be441-a3d5-485d-9da3-dc95799481cf",
+      "name": "Create template - default",
+      "request": {
+        "urlPathTemplate": "/v1/templates",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/TemplateResponse.json\",\n  \"add_security_recommendation\": true,\n  \"body_content\": \"body_content\",\n  \"buttons\": {\n    \"key\": \"value\"\n  },\n  \"category\": \"category\",\n  \"channel_name\": \"channel_name\",\n  \"code_expiration_minutes\": 1000000,\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"display_name\": \"display_name\",\n  \"footer_content\": \"footer_content\",\n  \"header_content\": \"header_content\",\n  \"header_type\": \"header_type\",\n  \"id\": \"id\",\n  \"language\": \"language\",\n  \"meta_template_id\": \"meta_template_id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"quality_rating\": \"quality_rating\",\n  \"sample_values\": {\n    \"key\": \"value\"\n  },\n  \"status\": \"status\",\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "374be441-a3d5-485d-9da3-dc95799481cf",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d9540f59-7dd3-4416-af5b-925bcd4be150",
+      "name": "Sync templates - default",
+      "request": {
+        "urlPathTemplate": "/v1/templates/sync",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d9540f59-7dd3-4416-af5b-925bcd4be150",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "b6c5515c-a729-46e0-85cd-0648051ca65e",
+      "name": "Get template - default",
+      "request": {
+        "urlPathTemplate": "/v1/templates/{id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/TemplateResponse.json\",\n  \"add_security_recommendation\": true,\n  \"body_content\": \"body_content\",\n  \"buttons\": {\n    \"key\": \"value\"\n  },\n  \"category\": \"category\",\n  \"channel_name\": \"channel_name\",\n  \"code_expiration_minutes\": 1000000,\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"display_name\": \"display_name\",\n  \"footer_content\": \"footer_content\",\n  \"header_content\": \"header_content\",\n  \"header_type\": \"header_type\",\n  \"id\": \"id\",\n  \"language\": \"language\",\n  \"meta_template_id\": \"meta_template_id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"quality_rating\": \"quality_rating\",\n  \"sample_values\": {\n    \"key\": \"value\"\n  },\n  \"status\": \"status\",\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b6c5515c-a729-46e0-85cd-0648051ca65e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "86a7749f-2a46-4e61-b02c-ab319b4c6b9f",
+      "name": "Update template - default",
+      "request": {
+        "urlPathTemplate": "/v1/templates/{id}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/TemplateResponse.json\",\n  \"add_security_recommendation\": true,\n  \"body_content\": \"body_content\",\n  \"buttons\": {\n    \"key\": \"value\"\n  },\n  \"category\": \"category\",\n  \"channel_name\": \"channel_name\",\n  \"code_expiration_minutes\": 1000000,\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"created_by\": \"created_by\",\n  \"display_name\": \"display_name\",\n  \"footer_content\": \"footer_content\",\n  \"header_content\": \"header_content\",\n  \"header_type\": \"header_type\",\n  \"id\": \"id\",\n  \"language\": \"language\",\n  \"meta_template_id\": \"meta_template_id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"organization_id\": \"organization_id\",\n  \"quality_rating\": \"quality_rating\",\n  \"sample_values\": {\n    \"key\": \"value\"\n  },\n  \"status\": \"status\",\n  \"updated_by\": \"updated_by\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "86a7749f-2a46-4e61-b02c-ab319b4c6b9f",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "42296cfa-aaa7-4837-9df1-f10cb41d62c5",
+      "name": "Delete template - default",
+      "request": {
+        "urlPathTemplate": "/v1/templates/{id}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "42296cfa-aaa7-4837-9df1-f10cb41d62c5",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "413480bf-6583-4514-b268-2f7321fd4b27",
+      "name": "Submit template for approval - default",
+      "request": {
+        "urlPathTemplate": "/v1/templates/{id}/submit",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "id": {
+            "equalTo": "id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "413480bf-6583-4514-b268-2f7321fd4b27",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "total": 109
+  }
+}
