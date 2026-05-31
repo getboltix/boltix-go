@@ -34,7 +34,7 @@ func NewRawClient(options *core.RequestOptions) *RawClient {
 func (r *RawClient) ListStores(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListStoresOutputBody], error) {
+) (*core.Response[[]*boltixgo.StoreResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -63,10 +63,10 @@ func (r *RawClient) ListStores(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListStoresOutputBody]{
+	return &core.Response[[]*boltixgo.StoreResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Stores,
 	}, nil
 }
 
@@ -245,7 +245,7 @@ func (r *RawClient) ListProducts(
 	ctx context.Context,
 	request *boltixgo.ListProductsCatalogRequest,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListProductsOutputBody], error) {
+) (*core.Response[[]*boltixgo.ProductResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -277,10 +277,10 @@ func (r *RawClient) ListProducts(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListProductsOutputBody]{
+	return &core.Response[[]*boltixgo.ProductResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Products,
 	}, nil
 }
 

@@ -366,7 +366,7 @@ type ListEventsOutputBody struct {
 	// A URL to the JSON Schema for this object.
 	Schema *string `json:"$schema,omitempty" url:"$schema,omitempty"`
 	// List of audit events
-	Events []*EventResponse `json:"events,omitempty" url:"events,omitempty"`
+	Events []*EventResponse `json:"events" url:"events"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`

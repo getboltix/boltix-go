@@ -4,6 +4,9 @@ package audit
 
 import (
 	context "context"
+	fmt "fmt"
+	http "net/http"
+	strconv "strconv"
 
 	boltixgo "github.com/getboltix/boltix-go"
 	core "github.com/getboltix/boltix-go/core"
@@ -38,16 +41,64 @@ func (c *Client) ListEvents(
 	ctx context.Context,
 	request *boltixgo.ListEventsAuditRequest,
 	opts ...option.RequestOption,
-) (*boltixgo.ListEventsOutputBody, error) {
-	response, err := c.WithRawResponse.ListEvents(
-		ctx,
-		request,
-		opts...,
+) (*core.Page[*int64, *boltixgo.EventResponse, *boltixgo.ListEventsOutputBody], error) {
+	options := core.NewRequestOptions(opts...)
+	baseURL := internal.ResolveBaseURL(
+		options.BaseURL,
+		c.baseURL,
+		"https://api.boltix.app",
 	)
+	endpointURL := baseURL + "/v1/events"
+	queryParams, err := internal.QueryValues(request)
 	if err != nil {
 		return nil, err
 	}
-	return response.Body, nil
+	headers := internal.MergeHeaders(
+		c.options.ToHeader(),
+		options.ToHeader(),
+	)
+	prepareCall := func(pageRequest *core.PageRequest[*int64]) *internal.CallParams {
+		if pageRequest.Cursor != nil {
+			queryParams.Set("offset", fmt.Sprintf("%v", *pageRequest.Cursor))
+		}
+		nextURL := endpointURL
+		if len(queryParams) > 0 {
+			nextURL += "?" + queryParams.Encode()
+		}
+		return &internal.CallParams{
+			URL:             nextURL,
+			Method:          http.MethodGet,
+			Headers:         headers,
+			MaxAttempts:     options.MaxAttempts,
+			BodyProperties:  options.BodyProperties,
+			QueryParameters: options.QueryParameters,
+			Client:          options.HTTPClient,
+			Response:        pageRequest.Response,
+		}
+	}
+	var next int64 = 1
+	if queryParams.Has("offset") {
+		var err error
+		if next, err = strconv.ParseInt(queryParams.Get("offset"), 10, 64); err != nil {
+			return nil, err
+		}
+	}
+
+	readPageResponse := func(response *boltixgo.ListEventsOutputBody) *core.PageResponse[*int64, *boltixgo.EventResponse, *boltixgo.ListEventsOutputBody] {
+		next += 1
+		results := response.GetEvents()
+		return &core.PageResponse[*int64, *boltixgo.EventResponse, *boltixgo.ListEventsOutputBody]{
+			Results:  results,
+			Response: response,
+			Next:     &next,
+		}
+	}
+	pager := internal.NewOffsetPager(
+		c.caller,
+		prepareCall,
+		readPageResponse,
+	)
+	return pager.GetPage(ctx, &next)
 }
 
 // Returns a single audit event by ID.

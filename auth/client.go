@@ -66,20 +66,3 @@ func (c *Client) Refresh(
 	}
 	return response.Body, nil
 }
-
-// Creates a new account in the specified organization.
-func (c *Client) Register(
-	ctx context.Context,
-	request *boltixgo.RegisterInputBody,
-	opts ...option.RequestOption,
-) (*boltixgo.RegisterOutputBody, error) {
-	response, err := c.WithRawResponse.Register(
-		ctx,
-		request,
-		opts...,
-	)
-	if err != nil {
-		return nil, err
-	}
-	return response.Body, nil
-}

@@ -34,7 +34,7 @@ func NewRawClient(options *core.RequestOptions) *RawClient {
 func (r *RawClient) ListPanels(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListPanelsOutputBody], error) {
+) (*core.Response[[]*boltixgo.PanelResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -63,10 +63,10 @@ func (r *RawClient) ListPanels(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListPanelsOutputBody]{
+	return &core.Response[[]*boltixgo.PanelResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Panels,
 	}, nil
 }
 

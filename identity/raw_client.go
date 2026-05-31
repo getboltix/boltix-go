@@ -34,7 +34,7 @@ func NewRawClient(options *core.RequestOptions) *RawClient {
 func (r *RawClient) ListAccounts(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListAccountsOutputBody], error) {
+) (*core.Response[[]*boltixgo.IdentityAccountResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -63,52 +63,10 @@ func (r *RawClient) ListAccounts(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListAccountsOutputBody]{
+	return &core.Response[[]*boltixgo.IdentityAccountResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
-	}, nil
-}
-
-func (r *RawClient) CreateAccount(
-	ctx context.Context,
-	request *boltixgo.CreateAccountInputBody,
-	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.IdentityAccountResponse], error) {
-	options := core.NewRequestOptions(opts...)
-	baseURL := internal.ResolveBaseURL(
-		options.BaseURL,
-		r.baseURL,
-		"https://api.boltix.app",
-	)
-	endpointURL := baseURL + "/v1/accounts"
-	headers := internal.MergeHeaders(
-		r.options.ToHeader(),
-		options.ToHeader(),
-	)
-	headers.Add("Content-Type", "application/json")
-	var response *boltixgo.IdentityAccountResponse
-	raw, err := r.caller.Call(
-		ctx,
-		&internal.CallParams{
-			URL:             endpointURL,
-			Method:          http.MethodPost,
-			Headers:         headers,
-			MaxAttempts:     options.MaxAttempts,
-			BodyProperties:  options.BodyProperties,
-			QueryParameters: options.QueryParameters,
-			Client:          options.HTTPClient,
-			Request:         request,
-			Response:        &response,
-		},
-	)
-	if err != nil {
-		return nil, err
-	}
-	return &core.Response[*boltixgo.IdentityAccountResponse]{
-		StatusCode: raw.StatusCode,
-		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Accounts,
 	}, nil
 }
 

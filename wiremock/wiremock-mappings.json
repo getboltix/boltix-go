@@ -33,37 +33,6 @@
       "postServeActions": []
     },
     {
-      "id": "707118f9-604d-425b-ad3a-45c7d1293020",
-      "name": "Create account - default",
-      "request": {
-        "urlPathTemplate": "/v1/accounts",
-        "method": "POST",
-        "headers": {
-          "Authorization": {
-            "matches": "Bearer .+"
-          }
-        }
-      },
-      "response": {
-        "status": 201,
-        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/IdentityAccountResponse.json\",\n  \"active\": true,\n  \"available\": true,\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"display_name\": \"display_name\",\n  \"email\": \"email\",\n  \"id\": \"id\",\n  \"idp_type\": \"idp_type\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"organization_id\": \"organization_id\",\n  \"role_id\": \"role_id\",\n  \"super_admin\": true\n}",
-        "headers": {
-          "Content-Type": "application/json"
-        }
-      },
-      "uuid": "707118f9-604d-425b-ad3a-45c7d1293020",
-      "persistent": true,
-      "priority": 3,
-      "metadata": {
-        "mocklab": {
-          "created": {
-            "at": "2020-01-01T00:00:00.000Z",
-            "via": "SYSTEM"
-          }
-        }
-      }
-    },
-    {
       "id": "b4a7858c-e049-4773-b8e0-6d5c7b24178c",
       "name": "Get profile - default",
       "request": {
@@ -545,32 +514,6 @@
         }
       },
       "uuid": "67c90d54-d113-4cfb-a7e0-9cd4d3513e19",
-      "persistent": true,
-      "priority": 3,
-      "metadata": {
-        "mocklab": {
-          "created": {
-            "at": "2020-01-01T00:00:00.000Z",
-            "via": "SYSTEM"
-          }
-        }
-      }
-    },
-    {
-      "id": "a5494e75-4e76-45a1-bb28-f2a5af106de7",
-      "name": "Register - default",
-      "request": {
-        "urlPathTemplate": "/v1/auth/register",
-        "method": "POST"
-      },
-      "response": {
-        "status": 201,
-        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/RegisterOutputBody.json\",\n  \"account\": {\n    \"$schema\": \"https://api.boltix.app/schemas/IdentityAccountResponse.json\",\n    \"active\": true,\n    \"available\": true,\n    \"config\": {\n      \"key\": \"value\"\n    },\n    \"created\": \"2024-01-15T09:30:00Z\",\n    \"display_name\": \"display_name\",\n    \"email\": \"email\",\n    \"id\": \"id\",\n    \"idp_type\": \"idp_type\",\n    \"modified\": \"2024-01-15T09:30:00Z\",\n    \"organization_id\": \"organization_id\",\n    \"role_id\": \"role_id\",\n    \"super_admin\": true\n  }\n}",
-        "headers": {
-          "Content-Type": "application/json"
-        }
-      },
-      "uuid": "a5494e75-4e76-45a1-bb28-f2a5af106de7",
       "persistent": true,
       "priority": 3,
       "metadata": {
@@ -2433,37 +2376,6 @@
       "postServeActions": []
     },
     {
-      "id": "36a5564e-79b1-4fc0-b7d5-56121419018c",
-      "name": "Create organization - default",
-      "request": {
-        "urlPathTemplate": "/v1/organizations",
-        "method": "POST",
-        "headers": {
-          "Authorization": {
-            "matches": "Bearer .+"
-          }
-        }
-      },
-      "response": {
-        "status": 201,
-        "body": "{\n  \"$schema\": \"https://api.boltix.app/schemas/OrganizationResponse.json\",\n  \"config\": {\n    \"key\": \"value\"\n  },\n  \"created\": \"2024-01-15T09:30:00Z\",\n  \"id\": \"id\",\n  \"modified\": \"2024-01-15T09:30:00Z\",\n  \"name\": \"name\",\n  \"slug\": \"slug\"\n}",
-        "headers": {
-          "Content-Type": "application/json"
-        }
-      },
-      "uuid": "36a5564e-79b1-4fc0-b7d5-56121419018c",
-      "persistent": true,
-      "priority": 3,
-      "metadata": {
-        "mocklab": {
-          "created": {
-            "at": "2020-01-01T00:00:00.000Z",
-            "via": "SYSTEM"
-          }
-        }
-      }
-    },
-    {
       "id": "8143b81a-b3d4-4819-8451-a74c7f43c2ec",
       "name": "List handoffs - default",
       "request": {
@@ -3700,6 +3612,6 @@
     }
   ],
   "meta": {
-    "total": 109
+    "total": 106
   }
 }

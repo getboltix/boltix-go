@@ -35,7 +35,7 @@ func (r *RawClient) ListHandoffs(
 	ctx context.Context,
 	request *boltixgo.ListHandoffsRoutingRequest,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListHandoffsOutputBody], error) {
+) (*core.Response[[]*boltixgo.HandoffResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -71,10 +71,10 @@ func (r *RawClient) ListHandoffs(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListHandoffsOutputBody]{
+	return &core.Response[[]*boltixgo.HandoffResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Handoffs,
 	}, nil
 }
 
@@ -249,7 +249,7 @@ func (r *RawClient) ResumeHandoff(
 func (r *RawClient) ListTeams(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListTeamsOutputBody], error) {
+) (*core.Response[[]*boltixgo.TeamResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -278,10 +278,10 @@ func (r *RawClient) ListTeams(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListTeamsOutputBody]{
+	return &core.Response[[]*boltixgo.TeamResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Teams,
 	}, nil
 }
 
@@ -460,7 +460,7 @@ func (r *RawClient) ListAgents(
 	ctx context.Context,
 	request *boltixgo.ListAgentsRoutingRequest,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListAgentsOutputBody], error) {
+) (*core.Response[[]*boltixgo.AgentResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -492,10 +492,10 @@ func (r *RawClient) ListAgents(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListAgentsOutputBody]{
+	return &core.Response[[]*boltixgo.AgentResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Agents,
 	}, nil
 }
 

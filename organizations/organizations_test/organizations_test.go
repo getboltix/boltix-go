@@ -10,7 +10,6 @@ import (
 	os "os"
 	testing "testing"
 
-	boltixgo "github.com/getboltix/boltix-go"
 	client "github.com/getboltix/boltix-go/client"
 	option "github.com/getboltix/boltix-go/option"
 	require "github.com/stretchr/testify/require"
@@ -119,31 +118,4 @@ func TestOrganizationsListWithWireMock(
 
 	require.NoError(t, invocationErr, "Client method call should succeed")
 	VerifyRequestCount(t, "TestOrganizationsListWithWireMock", "GET", "/v1/organizations", nil, 1)
-}
-
-func TestOrganizationsCreateWithWireMock(
-	t *testing.T,
-) {
-	WireMockBaseURL := os.Getenv("WIREMOCK_URL")
-	if WireMockBaseURL == "" {
-		WireMockBaseURL = "http://localhost:8080"
-	}
-	client := client.NewClient(
-		option.WithBaseURL(WireMockBaseURL),
-		option.WithToken("test-token"),
-	)
-	request := &boltixgo.CreateOrganizationInputBody{
-		Name: "name",
-		Slug: "slug",
-	}
-	_, invocationErr := client.Organizations.Create(
-		context.TODO(),
-		request,
-		option.WithHTTPHeader(
-			http.Header{"X-Test-Id": []string{"TestOrganizationsCreateWithWireMock"}},
-		),
-	)
-
-	require.NoError(t, invocationErr, "Client method call should succeed")
-	VerifyRequestCount(t, "TestOrganizationsCreateWithWireMock", "POST", "/v1/organizations", nil, 1)
 }

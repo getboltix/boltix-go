@@ -8,6 +8,8 @@ package api
 // if any.
 var Environments = struct {
 	Production string
+	Local      string
 }{
 	Production: "https://api.boltix.app",
+	Local:      "http://localhost:8080",
 }

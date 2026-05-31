@@ -99,33 +99,6 @@ func TestIdentityListAccountsWithWireMock(
 	VerifyRequestCount(t, "TestIdentityListAccountsWithWireMock", "GET", "/v1/accounts", nil, 1)
 }
 
-func TestIdentityCreateAccountWithWireMock(
-	t *testing.T,
-) {
-	WireMockBaseURL := os.Getenv("WIREMOCK_URL")
-	if WireMockBaseURL == "" {
-		WireMockBaseURL = "http://localhost:8080"
-	}
-	client := client.NewClient(
-		option.WithBaseURL(WireMockBaseURL),
-		option.WithToken("test-token"),
-	)
-	request := &boltixgo.CreateAccountInputBody{
-		Email:    "email",
-		Password: "password",
-	}
-	_, invocationErr := client.Identity.CreateAccount(
-		context.TODO(),
-		request,
-		option.WithHTTPHeader(
-			http.Header{"X-Test-Id": []string{"TestIdentityCreateAccountWithWireMock"}},
-		),
-	)
-
-	require.NoError(t, invocationErr, "Client method call should succeed")
-	VerifyRequestCount(t, "TestIdentityCreateAccountWithWireMock", "POST", "/v1/accounts", nil, 1)
-}
-
 func TestIdentityGetProfileWithWireMock(
 	t *testing.T,
 ) {

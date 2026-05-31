@@ -34,7 +34,7 @@ func NewRawClient(options *core.RequestOptions) *RawClient {
 func (r *RawClient) ListContexts(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListContextsOutputBody], error) {
+) (*core.Response[[]*boltixgo.IntelligenceContextResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -63,10 +63,10 @@ func (r *RawClient) ListContexts(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListContextsOutputBody]{
+	return &core.Response[[]*boltixgo.IntelligenceContextResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Contexts,
 	}, nil
 }
 

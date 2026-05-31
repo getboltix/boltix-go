@@ -52,26 +52,9 @@ func (c *Client) GetCurrent(
 func (c *Client) List(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListOrganizationsOutputBody, error) {
+) ([]*boltixgo.OrganizationResponse, error) {
 	response, err := c.WithRawResponse.List(
 		ctx,
-		opts...,
-	)
-	if err != nil {
-		return nil, err
-	}
-	return response.Body, nil
-}
-
-// Creates a new organization.
-func (c *Client) Create(
-	ctx context.Context,
-	request *boltixgo.CreateOrganizationInputBody,
-	opts ...option.RequestOption,
-) (*boltixgo.OrganizationResponse, error) {
-	response, err := c.WithRawResponse.Create(
-		ctx,
-		request,
 		opts...,
 	)
 	if err != nil {

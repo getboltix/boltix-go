@@ -123,7 +123,7 @@ func (r *RawClient) UpdateConfig(
 func (r *RawClient) ListTriggers(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListTriggersOutputBody], error) {
+) (*core.Response[[]*boltixgo.AutomationTriggerResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -152,10 +152,10 @@ func (r *RawClient) ListTriggers(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListTriggersOutputBody]{
+	return &core.Response[[]*boltixgo.AutomationTriggerResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Triggers,
 	}, nil
 }
 
@@ -333,7 +333,7 @@ func (r *RawClient) DeleteTrigger(
 func (r *RawClient) ListWorkflows(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListWorkflowsOutputBody], error) {
+) (*core.Response[[]*boltixgo.AutomationWorkflowResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -362,10 +362,10 @@ func (r *RawClient) ListWorkflows(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListWorkflowsOutputBody]{
+	return &core.Response[[]*boltixgo.AutomationWorkflowResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Workflows,
 	}, nil
 }
 

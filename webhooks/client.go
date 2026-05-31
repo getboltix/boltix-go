@@ -37,7 +37,7 @@ func NewClient(options *core.RequestOptions) *Client {
 func (c *Client) ListActions(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListActionsOutputBody, error) {
+) ([]*boltixgo.ActionResponse, error) {
 	response, err := c.WithRawResponse.ListActions(
 		ctx,
 		opts...,
@@ -120,7 +120,7 @@ func (c *Client) DeleteAction(
 func (c *Client) List(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListWebhooksOutputBody, error) {
+) ([]*boltixgo.WebhookResponse, error) {
 	response, err := c.WithRawResponse.List(
 		ctx,
 		opts...,

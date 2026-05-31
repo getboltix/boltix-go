@@ -37,7 +37,7 @@ func NewClient(options *core.RequestOptions) *Client {
 func (c *Client) List(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListChannelsOutputBody, error) {
+) ([]*boltixgo.ChannelResponse, error) {
 	response, err := c.WithRawResponse.List(
 		ctx,
 		opts...,

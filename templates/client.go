@@ -37,7 +37,7 @@ func NewClient(options *core.RequestOptions) *Client {
 func (c *Client) List(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListTemplatesOutputBody, error) {
+) ([]*boltixgo.TemplateResponse, error) {
 	response, err := c.WithRawResponse.List(
 		ctx,
 		opts...,

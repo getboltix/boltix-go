@@ -34,7 +34,7 @@ func NewRawClient(options *core.RequestOptions) *RawClient {
 func (r *RawClient) List(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListCampaignsOutputBody], error) {
+) (*core.Response[[]*boltixgo.CampaignResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -63,10 +63,10 @@ func (r *RawClient) List(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListCampaignsOutputBody]{
+	return &core.Response[[]*boltixgo.CampaignResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Campaigns,
 	}, nil
 }
 
@@ -327,7 +327,7 @@ func (r *RawClient) ListRecipients(
 	ctx context.Context,
 	request *boltixgo.ListRecipientsCampaignsRequest,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListRecipientsOutputBody], error) {
+) (*core.Response[[]*boltixgo.RecipientResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -359,10 +359,10 @@ func (r *RawClient) ListRecipients(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListRecipientsOutputBody]{
+	return &core.Response[[]*boltixgo.RecipientResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Recipients,
 	}, nil
 }
 
@@ -370,7 +370,7 @@ func (r *RawClient) AddRecipients(
 	ctx context.Context,
 	request *boltixgo.AddRecipientsInputBody,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.AddRecipientsOutputBody], error) {
+) (*core.Response[[]*boltixgo.RecipientResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -404,10 +404,10 @@ func (r *RawClient) AddRecipients(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.AddRecipientsOutputBody]{
+	return &core.Response[[]*boltixgo.RecipientResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Recipients,
 	}, nil
 }
 

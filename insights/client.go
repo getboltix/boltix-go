@@ -37,7 +37,7 @@ func NewClient(options *core.RequestOptions) *Client {
 func (c *Client) ListPanels(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListPanelsOutputBody, error) {
+) ([]*boltixgo.PanelResponse, error) {
 	response, err := c.WithRawResponse.ListPanels(
 		ctx,
 		opts...,

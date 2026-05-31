@@ -73,7 +73,7 @@ func (r *RawClient) GetCurrent(
 func (r *RawClient) List(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListOrganizationsOutputBody], error) {
+) (*core.Response[[]*boltixgo.OrganizationResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -102,51 +102,9 @@ func (r *RawClient) List(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListOrganizationsOutputBody]{
+	return &core.Response[[]*boltixgo.OrganizationResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
-	}, nil
-}
-
-func (r *RawClient) Create(
-	ctx context.Context,
-	request *boltixgo.CreateOrganizationInputBody,
-	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.OrganizationResponse], error) {
-	options := core.NewRequestOptions(opts...)
-	baseURL := internal.ResolveBaseURL(
-		options.BaseURL,
-		r.baseURL,
-		"https://api.boltix.app",
-	)
-	endpointURL := baseURL + "/v1/organizations"
-	headers := internal.MergeHeaders(
-		r.options.ToHeader(),
-		options.ToHeader(),
-	)
-	headers.Add("Content-Type", "application/json")
-	var response *boltixgo.OrganizationResponse
-	raw, err := r.caller.Call(
-		ctx,
-		&internal.CallParams{
-			URL:             endpointURL,
-			Method:          http.MethodPost,
-			Headers:         headers,
-			MaxAttempts:     options.MaxAttempts,
-			BodyProperties:  options.BodyProperties,
-			QueryParameters: options.QueryParameters,
-			Client:          options.HTTPClient,
-			Request:         request,
-			Response:        &response,
-		},
-	)
-	if err != nil {
-		return nil, err
-	}
-	return &core.Response[*boltixgo.OrganizationResponse]{
-		StatusCode: raw.StatusCode,
-		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Organizations,
 	}, nil
 }

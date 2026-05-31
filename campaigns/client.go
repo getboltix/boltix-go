@@ -37,7 +37,7 @@ func NewClient(options *core.RequestOptions) *Client {
 func (c *Client) List(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListCampaignsOutputBody, error) {
+) ([]*boltixgo.CampaignResponse, error) {
 	response, err := c.WithRawResponse.List(
 		ctx,
 		opts...,
@@ -155,7 +155,7 @@ func (c *Client) ListRecipients(
 	ctx context.Context,
 	request *boltixgo.ListRecipientsCampaignsRequest,
 	opts ...option.RequestOption,
-) (*boltixgo.ListRecipientsOutputBody, error) {
+) ([]*boltixgo.RecipientResponse, error) {
 	response, err := c.WithRawResponse.ListRecipients(
 		ctx,
 		request,
@@ -172,7 +172,7 @@ func (c *Client) AddRecipients(
 	ctx context.Context,
 	request *boltixgo.AddRecipientsInputBody,
 	opts ...option.RequestOption,
-) (*boltixgo.AddRecipientsOutputBody, error) {
+) ([]*boltixgo.RecipientResponse, error) {
 	response, err := c.WithRawResponse.AddRecipients(
 		ctx,
 		request,

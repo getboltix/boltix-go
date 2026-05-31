@@ -37,7 +37,7 @@ func NewClient(options *core.RequestOptions) *Client {
 func (c *Client) ListStores(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListStoresOutputBody, error) {
+) ([]*boltixgo.StoreResponse, error) {
 	response, err := c.WithRawResponse.ListStores(
 		ctx,
 		opts...,
@@ -121,7 +121,7 @@ func (c *Client) ListProducts(
 	ctx context.Context,
 	request *boltixgo.ListProductsCatalogRequest,
 	opts ...option.RequestOption,
-) (*boltixgo.ListProductsOutputBody, error) {
+) ([]*boltixgo.ProductResponse, error) {
 	response, err := c.WithRawResponse.ListProducts(
 		ctx,
 		request,

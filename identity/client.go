@@ -37,26 +37,9 @@ func NewClient(options *core.RequestOptions) *Client {
 func (c *Client) ListAccounts(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListAccountsOutputBody, error) {
+) ([]*boltixgo.IdentityAccountResponse, error) {
 	response, err := c.WithRawResponse.ListAccounts(
 		ctx,
-		opts...,
-	)
-	if err != nil {
-		return nil, err
-	}
-	return response.Body, nil
-}
-
-// Creates a new account in the current organization.
-func (c *Client) CreateAccount(
-	ctx context.Context,
-	request *boltixgo.CreateAccountInputBody,
-	opts ...option.RequestOption,
-) (*boltixgo.IdentityAccountResponse, error) {
-	response, err := c.WithRawResponse.CreateAccount(
-		ctx,
-		request,
 		opts...,
 	)
 	if err != nil {

@@ -202,7 +202,7 @@ type ListMessagesOutputBody struct {
 	// A URL to the JSON Schema for this object.
 	Schema *string `json:"$schema,omitempty" url:"$schema,omitempty"`
 	// List of messages
-	Messages []*MessageResponse `json:"messages,omitempty" url:"messages,omitempty"`
+	Messages []*MessageResponse `json:"messages" url:"messages"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`

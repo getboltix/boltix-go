@@ -11,6 +11,278 @@ import (
 )
 
 var (
+	createAccountInputBodyFieldSchema      = big.NewInt(1 << 0)
+	createAccountInputBodyFieldDisplayName = big.NewInt(1 << 1)
+	createAccountInputBodyFieldEmail       = big.NewInt(1 << 2)
+	createAccountInputBodyFieldPassword    = big.NewInt(1 << 3)
+)
+
+type CreateAccountInputBody struct {
+	// A URL to the JSON Schema for this object.
+	Schema *string `json:"$schema,omitempty" url:"$schema,omitempty"`
+	// Optional display name
+	DisplayName *string `json:"display_name,omitempty" url:"display_name,omitempty"`
+	// Account email address
+	Email string `json:"email" url:"email"`
+	// Account password (min 8 characters)
+	Password string `json:"password" url:"password"`
+
+	// Private bitmask of fields set to an explicit value and therefore not to be omitted
+	explicitFields *big.Int `json:"-" url:"-"`
+
+	extraProperties map[string]interface{}
+	rawJSON         json.RawMessage
+}
+
+func (c *CreateAccountInputBody) GetSchema() *string {
+	if c == nil {
+		return nil
+	}
+	return c.Schema
+}
+
+func (c *CreateAccountInputBody) GetDisplayName() *string {
+	if c == nil {
+		return nil
+	}
+	return c.DisplayName
+}
+
+func (c *CreateAccountInputBody) GetEmail() string {
+	if c == nil {
+		return ""
+	}
+	return c.Email
+}
+
+func (c *CreateAccountInputBody) GetPassword() string {
+	if c == nil {
+		return ""
+	}
+	return c.Password
+}
+
+func (c *CreateAccountInputBody) GetExtraProperties() map[string]interface{} {
+	if c == nil {
+		return nil
+	}
+	return c.extraProperties
+}
+
+func (c *CreateAccountInputBody) require(field *big.Int) {
+	if c.explicitFields == nil {
+		c.explicitFields = big.NewInt(0)
+	}
+	c.explicitFields.Or(c.explicitFields, field)
+}
+
+// SetSchema sets the Schema field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *CreateAccountInputBody) SetSchema(schema *string) {
+	c.Schema = schema
+	c.require(createAccountInputBodyFieldSchema)
+}
+
+// SetDisplayName sets the DisplayName field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *CreateAccountInputBody) SetDisplayName(displayName *string) {
+	c.DisplayName = displayName
+	c.require(createAccountInputBodyFieldDisplayName)
+}
+
+// SetEmail sets the Email field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *CreateAccountInputBody) SetEmail(email string) {
+	c.Email = email
+	c.require(createAccountInputBodyFieldEmail)
+}
+
+// SetPassword sets the Password field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *CreateAccountInputBody) SetPassword(password string) {
+	c.Password = password
+	c.require(createAccountInputBodyFieldPassword)
+}
+
+func (c *CreateAccountInputBody) UnmarshalJSON(data []byte) error {
+	type unmarshaler CreateAccountInputBody
+	var value unmarshaler
+	if err := json.Unmarshal(data, &value); err != nil {
+		return err
+	}
+	*c = CreateAccountInputBody(value)
+	extraProperties, err := internal.ExtractExtraProperties(data, *c)
+	if err != nil {
+		return err
+	}
+	c.extraProperties = extraProperties
+	c.rawJSON = json.RawMessage(data)
+	return nil
+}
+
+func (c *CreateAccountInputBody) MarshalJSON() ([]byte, error) {
+	type embed CreateAccountInputBody
+	var marshaler = struct {
+		embed
+	}{
+		embed: embed(*c),
+	}
+	explicitMarshaler := internal.HandleExplicitFields(marshaler, c.explicitFields)
+	return json.Marshal(explicitMarshaler)
+}
+
+func (c *CreateAccountInputBody) String() string {
+	if c == nil {
+		return "<nil>"
+	}
+	if len(c.rawJSON) > 0 {
+		if value, err := internal.StringifyJSON(c.rawJSON); err == nil {
+			return value
+		}
+	}
+	if value, err := internal.StringifyJSON(c); err == nil {
+		return value
+	}
+	return fmt.Sprintf("%#v", c)
+}
+
+var (
+	createOrganizationInputBodyFieldSchema = big.NewInt(1 << 0)
+	createOrganizationInputBodyFieldConfig = big.NewInt(1 << 1)
+	createOrganizationInputBodyFieldName   = big.NewInt(1 << 2)
+	createOrganizationInputBodyFieldSlug   = big.NewInt(1 << 3)
+)
+
+type CreateOrganizationInputBody struct {
+	// A URL to the JSON Schema for this object.
+	Schema *string `json:"$schema,omitempty" url:"$schema,omitempty"`
+	// Organization configuration (arbitrary JSON)
+	Config any `json:"config,omitempty" url:"config,omitempty"`
+	// Organization name
+	Name string `json:"name" url:"name"`
+	// Organization slug (lowercase alphanumeric with hyphens)
+	Slug string `json:"slug" url:"slug"`
+
+	// Private bitmask of fields set to an explicit value and therefore not to be omitted
+	explicitFields *big.Int `json:"-" url:"-"`
+
+	extraProperties map[string]interface{}
+	rawJSON         json.RawMessage
+}
+
+func (c *CreateOrganizationInputBody) GetSchema() *string {
+	if c == nil {
+		return nil
+	}
+	return c.Schema
+}
+
+func (c *CreateOrganizationInputBody) GetConfig() any {
+	if c == nil {
+		return nil
+	}
+	return c.Config
+}
+
+func (c *CreateOrganizationInputBody) GetName() string {
+	if c == nil {
+		return ""
+	}
+	return c.Name
+}
+
+func (c *CreateOrganizationInputBody) GetSlug() string {
+	if c == nil {
+		return ""
+	}
+	return c.Slug
+}
+
+func (c *CreateOrganizationInputBody) GetExtraProperties() map[string]interface{} {
+	if c == nil {
+		return nil
+	}
+	return c.extraProperties
+}
+
+func (c *CreateOrganizationInputBody) require(field *big.Int) {
+	if c.explicitFields == nil {
+		c.explicitFields = big.NewInt(0)
+	}
+	c.explicitFields.Or(c.explicitFields, field)
+}
+
+// SetSchema sets the Schema field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *CreateOrganizationInputBody) SetSchema(schema *string) {
+	c.Schema = schema
+	c.require(createOrganizationInputBodyFieldSchema)
+}
+
+// SetConfig sets the Config field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *CreateOrganizationInputBody) SetConfig(config any) {
+	c.Config = config
+	c.require(createOrganizationInputBodyFieldConfig)
+}
+
+// SetName sets the Name field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *CreateOrganizationInputBody) SetName(name string) {
+	c.Name = name
+	c.require(createOrganizationInputBodyFieldName)
+}
+
+// SetSlug sets the Slug field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *CreateOrganizationInputBody) SetSlug(slug string) {
+	c.Slug = slug
+	c.require(createOrganizationInputBodyFieldSlug)
+}
+
+func (c *CreateOrganizationInputBody) UnmarshalJSON(data []byte) error {
+	type unmarshaler CreateOrganizationInputBody
+	var value unmarshaler
+	if err := json.Unmarshal(data, &value); err != nil {
+		return err
+	}
+	*c = CreateOrganizationInputBody(value)
+	extraProperties, err := internal.ExtractExtraProperties(data, *c)
+	if err != nil {
+		return err
+	}
+	c.extraProperties = extraProperties
+	c.rawJSON = json.RawMessage(data)
+	return nil
+}
+
+func (c *CreateOrganizationInputBody) MarshalJSON() ([]byte, error) {
+	type embed CreateOrganizationInputBody
+	var marshaler = struct {
+		embed
+	}{
+		embed: embed(*c),
+	}
+	explicitMarshaler := internal.HandleExplicitFields(marshaler, c.explicitFields)
+	return json.Marshal(explicitMarshaler)
+}
+
+func (c *CreateOrganizationInputBody) String() string {
+	if c == nil {
+		return "<nil>"
+	}
+	if len(c.rawJSON) > 0 {
+		if value, err := internal.StringifyJSON(c.rawJSON); err == nil {
+			return value
+		}
+	}
+	if value, err := internal.StringifyJSON(c); err == nil {
+		return value
+	}
+	return fmt.Sprintf("%#v", c)
+}
+
+var (
 	errorDetailFieldLocation = big.NewInt(1 << 0)
 	errorDetailFieldMessage  = big.NewInt(1 << 1)
 	errorDetailFieldValue    = big.NewInt(1 << 2)
@@ -615,4 +887,259 @@ func (i *IdentityAccountResponse) String() string {
 		return value
 	}
 	return fmt.Sprintf("%#v", i)
+}
+
+var (
+	registerInputBodyFieldSchema           = big.NewInt(1 << 0)
+	registerInputBodyFieldDisplayName      = big.NewInt(1 << 1)
+	registerInputBodyFieldEmail            = big.NewInt(1 << 2)
+	registerInputBodyFieldOrganizationName = big.NewInt(1 << 3)
+	registerInputBodyFieldPassword         = big.NewInt(1 << 4)
+)
+
+type RegisterInputBody struct {
+	// A URL to the JSON Schema for this object.
+	Schema *string `json:"$schema,omitempty" url:"$schema,omitempty"`
+	// Optional display name
+	DisplayName *string `json:"display_name,omitempty" url:"display_name,omitempty"`
+	// Account email address
+	Email string `json:"email" url:"email"`
+	// Organization name for the new account
+	OrganizationName string `json:"organization_name" url:"organization_name"`
+	// Account password (min 8 characters)
+	Password string `json:"password" url:"password"`
+
+	// Private bitmask of fields set to an explicit value and therefore not to be omitted
+	explicitFields *big.Int `json:"-" url:"-"`
+
+	extraProperties map[string]interface{}
+	rawJSON         json.RawMessage
+}
+
+func (r *RegisterInputBody) GetSchema() *string {
+	if r == nil {
+		return nil
+	}
+	return r.Schema
+}
+
+func (r *RegisterInputBody) GetDisplayName() *string {
+	if r == nil {
+		return nil
+	}
+	return r.DisplayName
+}
+
+func (r *RegisterInputBody) GetEmail() string {
+	if r == nil {
+		return ""
+	}
+	return r.Email
+}
+
+func (r *RegisterInputBody) GetOrganizationName() string {
+	if r == nil {
+		return ""
+	}
+	return r.OrganizationName
+}
+
+func (r *RegisterInputBody) GetPassword() string {
+	if r == nil {
+		return ""
+	}
+	return r.Password
+}
+
+func (r *RegisterInputBody) GetExtraProperties() map[string]interface{} {
+	if r == nil {
+		return nil
+	}
+	return r.extraProperties
+}
+
+func (r *RegisterInputBody) require(field *big.Int) {
+	if r.explicitFields == nil {
+		r.explicitFields = big.NewInt(0)
+	}
+	r.explicitFields.Or(r.explicitFields, field)
+}
+
+// SetSchema sets the Schema field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (r *RegisterInputBody) SetSchema(schema *string) {
+	r.Schema = schema
+	r.require(registerInputBodyFieldSchema)
+}
+
+// SetDisplayName sets the DisplayName field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (r *RegisterInputBody) SetDisplayName(displayName *string) {
+	r.DisplayName = displayName
+	r.require(registerInputBodyFieldDisplayName)
+}
+
+// SetEmail sets the Email field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (r *RegisterInputBody) SetEmail(email string) {
+	r.Email = email
+	r.require(registerInputBodyFieldEmail)
+}
+
+// SetOrganizationName sets the OrganizationName field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (r *RegisterInputBody) SetOrganizationName(organizationName string) {
+	r.OrganizationName = organizationName
+	r.require(registerInputBodyFieldOrganizationName)
+}
+
+// SetPassword sets the Password field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (r *RegisterInputBody) SetPassword(password string) {
+	r.Password = password
+	r.require(registerInputBodyFieldPassword)
+}
+
+func (r *RegisterInputBody) UnmarshalJSON(data []byte) error {
+	type unmarshaler RegisterInputBody
+	var value unmarshaler
+	if err := json.Unmarshal(data, &value); err != nil {
+		return err
+	}
+	*r = RegisterInputBody(value)
+	extraProperties, err := internal.ExtractExtraProperties(data, *r)
+	if err != nil {
+		return err
+	}
+	r.extraProperties = extraProperties
+	r.rawJSON = json.RawMessage(data)
+	return nil
+}
+
+func (r *RegisterInputBody) MarshalJSON() ([]byte, error) {
+	type embed RegisterInputBody
+	var marshaler = struct {
+		embed
+	}{
+		embed: embed(*r),
+	}
+	explicitMarshaler := internal.HandleExplicitFields(marshaler, r.explicitFields)
+	return json.Marshal(explicitMarshaler)
+}
+
+func (r *RegisterInputBody) String() string {
+	if r == nil {
+		return "<nil>"
+	}
+	if len(r.rawJSON) > 0 {
+		if value, err := internal.StringifyJSON(r.rawJSON); err == nil {
+			return value
+		}
+	}
+	if value, err := internal.StringifyJSON(r); err == nil {
+		return value
+	}
+	return fmt.Sprintf("%#v", r)
+}
+
+var (
+	registerOutputBodyFieldSchema  = big.NewInt(1 << 0)
+	registerOutputBodyFieldAccount = big.NewInt(1 << 1)
+)
+
+type RegisterOutputBody struct {
+	// A URL to the JSON Schema for this object.
+	Schema *string `json:"$schema,omitempty" url:"$schema,omitempty"`
+	// Created account
+	Account *IdentityAccountResponse `json:"account" url:"account"`
+
+	// Private bitmask of fields set to an explicit value and therefore not to be omitted
+	explicitFields *big.Int `json:"-" url:"-"`
+
+	extraProperties map[string]interface{}
+	rawJSON         json.RawMessage
+}
+
+func (r *RegisterOutputBody) GetSchema() *string {
+	if r == nil {
+		return nil
+	}
+	return r.Schema
+}
+
+func (r *RegisterOutputBody) GetAccount() *IdentityAccountResponse {
+	if r == nil {
+		return nil
+	}
+	return r.Account
+}
+
+func (r *RegisterOutputBody) GetExtraProperties() map[string]interface{} {
+	if r == nil {
+		return nil
+	}
+	return r.extraProperties
+}
+
+func (r *RegisterOutputBody) require(field *big.Int) {
+	if r.explicitFields == nil {
+		r.explicitFields = big.NewInt(0)
+	}
+	r.explicitFields.Or(r.explicitFields, field)
+}
+
+// SetSchema sets the Schema field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (r *RegisterOutputBody) SetSchema(schema *string) {
+	r.Schema = schema
+	r.require(registerOutputBodyFieldSchema)
+}
+
+// SetAccount sets the Account field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (r *RegisterOutputBody) SetAccount(account *IdentityAccountResponse) {
+	r.Account = account
+	r.require(registerOutputBodyFieldAccount)
+}
+
+func (r *RegisterOutputBody) UnmarshalJSON(data []byte) error {
+	type unmarshaler RegisterOutputBody
+	var value unmarshaler
+	if err := json.Unmarshal(data, &value); err != nil {
+		return err
+	}
+	*r = RegisterOutputBody(value)
+	extraProperties, err := internal.ExtractExtraProperties(data, *r)
+	if err != nil {
+		return err
+	}
+	r.extraProperties = extraProperties
+	r.rawJSON = json.RawMessage(data)
+	return nil
+}
+
+func (r *RegisterOutputBody) MarshalJSON() ([]byte, error) {
+	type embed RegisterOutputBody
+	var marshaler = struct {
+		embed
+	}{
+		embed: embed(*r),
+	}
+	explicitMarshaler := internal.HandleExplicitFields(marshaler, r.explicitFields)
+	return json.Marshal(explicitMarshaler)
+}
+
+func (r *RegisterOutputBody) String() string {
+	if r == nil {
+		return "<nil>"
+	}
+	if len(r.rawJSON) > 0 {
+		if value, err := internal.StringifyJSON(r.rawJSON); err == nil {
+			return value
+		}
+	}
+	if value, err := internal.StringifyJSON(r); err == nil {
+		return value
+	}
+	return fmt.Sprintf("%#v", r)
 }

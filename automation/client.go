@@ -71,7 +71,7 @@ func (c *Client) UpdateConfig(
 func (c *Client) ListTriggers(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListTriggersOutputBody, error) {
+) ([]*boltixgo.AutomationTriggerResponse, error) {
 	response, err := c.WithRawResponse.ListTriggers(
 		ctx,
 		opts...,
@@ -154,7 +154,7 @@ func (c *Client) DeleteTrigger(
 func (c *Client) ListWorkflows(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListWorkflowsOutputBody, error) {
+) ([]*boltixgo.AutomationWorkflowResponse, error) {
 	response, err := c.WithRawResponse.ListWorkflows(
 		ctx,
 		opts...,

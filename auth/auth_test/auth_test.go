@@ -127,30 +127,3 @@ func TestAuthRefreshWithWireMock(
 	require.NoError(t, invocationErr, "Client method call should succeed")
 	VerifyRequestCount(t, "TestAuthRefreshWithWireMock", "POST", "/v1/auth/refresh", nil, 1)
 }
-
-func TestAuthRegisterWithWireMock(
-	t *testing.T,
-) {
-	WireMockBaseURL := os.Getenv("WIREMOCK_URL")
-	if WireMockBaseURL == "" {
-		WireMockBaseURL = "http://localhost:8080"
-	}
-	client := client.NewClient(
-		option.WithBaseURL(WireMockBaseURL),
-	)
-	request := &boltixgo.RegisterInputBody{
-		Email:            "email",
-		OrganizationName: "organization_name",
-		Password:         "password",
-	}
-	_, invocationErr := client.Auth.Register(
-		context.TODO(),
-		request,
-		option.WithHTTPHeader(
-			http.Header{"X-Test-Id": []string{"TestAuthRegisterWithWireMock"}},
-		),
-	)
-
-	require.NoError(t, invocationErr, "Client method call should succeed")
-	VerifyRequestCount(t, "TestAuthRegisterWithWireMock", "POST", "/v1/auth/register", nil, 1)
-}

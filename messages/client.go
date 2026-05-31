@@ -4,6 +4,9 @@ package messages
 
 import (
 	context "context"
+	fmt "fmt"
+	http "net/http"
+	strconv "strconv"
 
 	boltixgo "github.com/getboltix/boltix-go"
 	core "github.com/getboltix/boltix-go/core"
@@ -38,16 +41,67 @@ func (c *Client) List(
 	ctx context.Context,
 	request *boltixgo.ListMessagesRequest,
 	opts ...option.RequestOption,
-) (*boltixgo.ListMessagesOutputBody, error) {
-	response, err := c.WithRawResponse.List(
-		ctx,
-		request,
-		opts...,
+) (*core.Page[*int64, *boltixgo.MessageResponse, *boltixgo.ListMessagesOutputBody], error) {
+	options := core.NewRequestOptions(opts...)
+	baseURL := internal.ResolveBaseURL(
+		options.BaseURL,
+		c.baseURL,
+		"https://api.boltix.app",
 	)
+	endpointURL := internal.EncodeURL(
+		baseURL+"/v1/contacts/%v/messages",
+		request.ID,
+	)
+	queryParams, err := internal.QueryValues(request)
 	if err != nil {
 		return nil, err
 	}
-	return response.Body, nil
+	headers := internal.MergeHeaders(
+		c.options.ToHeader(),
+		options.ToHeader(),
+	)
+	prepareCall := func(pageRequest *core.PageRequest[*int64]) *internal.CallParams {
+		if pageRequest.Cursor != nil {
+			queryParams.Set("offset", fmt.Sprintf("%v", *pageRequest.Cursor))
+		}
+		nextURL := endpointURL
+		if len(queryParams) > 0 {
+			nextURL += "?" + queryParams.Encode()
+		}
+		return &internal.CallParams{
+			URL:             nextURL,
+			Method:          http.MethodGet,
+			Headers:         headers,
+			MaxAttempts:     options.MaxAttempts,
+			BodyProperties:  options.BodyProperties,
+			QueryParameters: options.QueryParameters,
+			Client:          options.HTTPClient,
+			Response:        pageRequest.Response,
+		}
+	}
+	var next int64 = 1
+	if queryParams.Has("offset") {
+		var err error
+		if next, err = strconv.ParseInt(queryParams.Get("offset"), 10, 64); err != nil {
+			return nil, err
+		}
+	}
+
+	readPageResponse := func(response *boltixgo.ListMessagesOutputBody) *core.PageResponse[*int64, *boltixgo.MessageResponse, *boltixgo.ListMessagesOutputBody] {
+		next += 1
+		results := response.GetMessages()
+		return &core.PageResponse[*int64, *boltixgo.MessageResponse, *boltixgo.ListMessagesOutputBody]{
+			Results:  results,
+			Response: response,
+			Next:     &next,
+		}
+	}
+	pager := internal.NewOffsetPager(
+		c.caller,
+		prepareCall,
+		readPageResponse,
+	)
+	return pager.GetPage(ctx, &next)
 }
 
 // Sends a message to a contact.

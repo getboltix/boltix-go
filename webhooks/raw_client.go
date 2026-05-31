@@ -34,7 +34,7 @@ func NewRawClient(options *core.RequestOptions) *RawClient {
 func (r *RawClient) ListActions(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListActionsOutputBody], error) {
+) (*core.Response[[]*boltixgo.ActionResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -63,10 +63,10 @@ func (r *RawClient) ListActions(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListActionsOutputBody]{
+	return &core.Response[[]*boltixgo.ActionResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Actions,
 	}, nil
 }
 
@@ -244,7 +244,7 @@ func (r *RawClient) DeleteAction(
 func (r *RawClient) List(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*core.Response[*boltixgo.ListWebhooksOutputBody], error) {
+) (*core.Response[[]*boltixgo.WebhookResponse], error) {
 	options := core.NewRequestOptions(opts...)
 	baseURL := internal.ResolveBaseURL(
 		options.BaseURL,
@@ -273,10 +273,10 @@ func (r *RawClient) List(
 	if err != nil {
 		return nil, err
 	}
-	return &core.Response[*boltixgo.ListWebhooksOutputBody]{
+	return &core.Response[[]*boltixgo.WebhookResponse]{
 		StatusCode: raw.StatusCode,
 		Header:     raw.Header,
-		Body:       response,
+		Body:       response.Webhooks,
 	}, nil
 }
 

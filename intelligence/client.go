@@ -37,7 +37,7 @@ func NewClient(options *core.RequestOptions) *Client {
 func (c *Client) ListContexts(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListContextsOutputBody, error) {
+) ([]*boltixgo.IntelligenceContextResponse, error) {
 	response, err := c.WithRawResponse.ListContexts(
 		ctx,
 		opts...,

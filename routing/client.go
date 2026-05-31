@@ -38,7 +38,7 @@ func (c *Client) ListHandoffs(
 	ctx context.Context,
 	request *boltixgo.ListHandoffsRoutingRequest,
 	opts ...option.RequestOption,
-) (*boltixgo.ListHandoffsOutputBody, error) {
+) ([]*boltixgo.HandoffResponse, error) {
 	response, err := c.WithRawResponse.ListHandoffs(
 		ctx,
 		request,
@@ -122,7 +122,7 @@ func (c *Client) ResumeHandoff(
 func (c *Client) ListTeams(
 	ctx context.Context,
 	opts ...option.RequestOption,
-) (*boltixgo.ListTeamsOutputBody, error) {
+) ([]*boltixgo.TeamResponse, error) {
 	response, err := c.WithRawResponse.ListTeams(
 		ctx,
 		opts...,
@@ -206,7 +206,7 @@ func (c *Client) ListAgents(
 	ctx context.Context,
 	request *boltixgo.ListAgentsRoutingRequest,
 	opts ...option.RequestOption,
-) (*boltixgo.ListAgentsOutputBody, error) {
+) ([]*boltixgo.AgentResponse, error) {
 	response, err := c.WithRawResponse.ListAgents(
 		ctx,
 		request,
